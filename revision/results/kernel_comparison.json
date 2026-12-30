@@ -1,0 +1,128 @@
+{
+ "gaussian_parameters": {
+  "all": 0.7307692307692308,
+  "all_CI95": [
+   0.6730769230769231,
+   0.7884615384615384
+  ],
+  "upper": 0.5,
+  "upper_CI95": [
+   0.5,
+   0.5
+  ]
+ },
+ "gaussian_entries_of_U": {
+  "all": 0.7307692307692308,
+  "all_CI95": [
+   0.6730769230769231,
+   0.7884615384615384
+  ],
+  "upper": 0.5,
+  "upper_CI95": [
+   0.5,
+   0.5
+  ]
+ },
+ "gaussian_symmetry_built_in": {
+  "all": 0.8558235549760973,
+  "all_CI95": [
+   0.813342025206432,
+   0.8983050847457628
+  ],
+  "upper": 0.8284482758620689,
+  "upper_CI95": [
+   0.7603448275862069,
+   0.8926724137931035
+  ]
+ },
+ "output_state_overlap": {
+  "all": 0.6418948283355063,
+  "all_CI95": [
+   0.5758365927857453,
+   0.7058887440243373
+  ],
+  "upper": 0.5,
+  "upper_CI95": [
+   0.5,
+   0.5
+  ]
+ },
+ "qkl_simulation": {
+  "all": 0.7719469795740983,
+  "all_CI95": [
+   0.7100146675358541,
+   0.8313803780964798
+  ],
+  "upper": 0.7435344827586207,
+  "upper_CI95": [
+   0.6560129310344828,
+   0.8280172413793103
+  ]
+ },
+ "qkl_experiment": {
+  "all": 0.82909604519774,
+  "all_CI95": [
+   0.7735767057800956,
+   0.8803780964797914
+  ],
+  "upper": 0.8413793103448275,
+  "upper_CI95": [
+   0.7663793103448275,
+   0.9125
+  ]
+ },
+ "qkl_simulation_3_branches": {
+  "all": 0.9294871794871795,
+  "all_CI95": [
+   0.891025641025641,
+   0.967948717948718
+  ],
+  "upper": 0.9,
+  "upper_CI95": [
+   0.8375,
+   0.9625
+  ]
+ },
+ "experiment_minus_simulation": {
+  "difference": 0.05714906562364175,
+  "CI95": [
+   0.010060843111690608,
+   0.1060408518035636
+  ],
+  "only_experiment_correct": 19,
+  "only_simulation_correct": 5,
+  "mcnemar_p": 0.006610751152038574
+ },
+ "projection_experiment": {
+  "as_measured": 0.82909604519774,
+  "symmetrized": 0.82909604519774,
+  "projected": 0.8076923076923077,
+  "magnitudes_of_eigenvalues": 0.7948717948717949
+ },
+ "projection_simulation": {
+  "as_measured": 0.7719469795740983,
+  "symmetrized": 0.7719469795740983,
+  "projected": 0.7564102564102564,
+  "magnitudes_of_eigenvalues": 0.7692307692307692
+ },
+ "correlation_experiment_simulation": {
+  "training": 0.9783780058595397,
+  "test": 0.9733554446646705
+ },
+ "closest_training_class_deg": 6.331658291457282,
+ "fraction_entangling_test": 0.3979591836734694,
+ "classes_outside_training_range": {
+  "qkl": {
+   "mean": 0.6817138726767247,
+   "std": 0.043572413092958166
+  },
+  "gaussian_parameters": {
+   "mean": 0.6573549645411939,
+   "std": 0.0582951867117594
+  },
+  "gaussian_symmetry_built_in": {
+   "mean": 0.5860610063744953,
+   "std": 0.04654147790349313
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "simulation_1_branch": {
+  "negative_weight": 0.11578029150407901,
+  "as_is": 0.7719469795740983,
+  "symmetrized": 0.7719469795740983,
+  "projected": 0.7564102564102564
+ },
+ "simulation_2_branch": {
+  "negative_weight": 3.5949323418303505e-16,
+  "as_is": 0.8333333333333333,
+  "symmetrized": 0.8333333333333333,
+  "projected": 0.8333333333333333
+ },
+ "simulation_3_branch": {
+  "negative_weight": 0.009845910524874364,
+  "as_is": 0.9294871794871795,
+  "symmetrized": 0.9294871794871795,
+  "projected": 0.9423076923076923
+ },
+ "experiment_1_branch": {
+  "negative_weight": 0.07373218240494071,
+  "as_is": 0.82909604519774,
+  "symmetrized": 0.82909604519774,
+  "projected": 0.8076923076923077
+ },
+ "experiment_2_branch": {
+  "negative_weight": 0.028177342239387594,
+  "as_is": 0.8889613211647109,
+  "symmetrized": 0.858974358974359,
+  "projected": 0.8717948717948718
+ },
+ "experiment_3_branch": {
+  "negative_weight": 0.027996290821398685,
+  "as_is": 0.950999565406345,
+  "symmetrized": 0.936006084311169,
+  "projected": 0.9424163407214254
+ },
+ "random_training_sets_1_branch": {
+  "mean": 0.7753858105171664,
+  "range95": [
+   0.6961755758365928,
+   0.8358349630595393
+  ]
+ },
+ "random_training_sets_2_branch": {
+  "mean": 0.844635593220339,
+  "range95": [
+   0.7755405258583224,
+   0.9125896349413298
+  ]
+ },
+ "random_training_sets_3_branch": {
+  "mean": 0.8683220338983051,
+  "range95": [
+   0.7970990873533247,
+   0.933941764450239
+  ]
+ }
+}

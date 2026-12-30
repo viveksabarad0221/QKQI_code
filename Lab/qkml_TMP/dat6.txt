@@ -1,0 +1,3548 @@
+%Vivek_Kernel_TMP.vs/1530
+     1      0.275     -0.258                1 
+
+%Vivek_Kernel_TMP.vs/1531
+     1      0.275     -0.258         -2.14257 
+
+%Vivek_Kernel_TMP.vs/1532
+     1      0.275     -0.258        -0.560583 
+
+%Vivek_Kernel_TMP.vs/1533
+     1      0.275     -0.258        -0.666359 
+
+%Vivek_Kernel_TMP.vs/1534
+     1      0.275     -0.258        -0.682221 
+
+%Vivek_Kernel_TMP.vs/1535
+     1      0.275     -0.258         0.593374 
+
+%Vivek_Kernel_TMP.vs/1536
+     1      0.275     -0.258          2.97366 
+
+%Vivek_Kernel_TMP.vs/1537
+     1      0.275     -0.258          2.65204 
+
+%Vivek_Kernel_TMP.vs/1538
+     1      0.275     -0.258           5.0796 
+
+%Vivek_Kernel_TMP.vs/1539
+     1      0.275     -0.258          3.08651 
+
+%Vivek_Kernel_TMP.vs/1540
+     1      0.275     -0.258          2.79522 
+
+%Vivek_Kernel_TMP.vs/1541
+     1      0.275     -0.258          2.34562 
+
+%Vivek_Kernel_TMP.vs/1542
+     1      0.275     -0.258          2.72536 
+
+%Vivek_Kernel_TMP.vs/1543
+     1      0.275     -0.258         -5.71862 
+
+%Vivek_Kernel_TMP.vs/1544
+     1      0.275     -0.258         -0.10366 
+
+%Vivek_Kernel_TMP.vs/1545
+     1      0.275     -0.258         -5.54894 
+
+%Vivek_Kernel_TMP.vs/1546
+     1      0.275     -0.258         -12.4287 
+
+%Vivek_Kernel_TMP.vs/1547
+     1      0.275     -0.258         -8.78946 
+
+%Vivek_Kernel_TMP.vs/1548
+     1      0.275     -0.258         -3.18794 
+
+%Vivek_Kernel_TMP.vs/1549
+     1      0.275     -0.258         0.376886 
+
+%Vivek_Kernel_TMP.vs/1550
+     1      0.275     -0.258          0.55689 
+
+%Vivek_Kernel_TMP.vs/1551
+     1      0.275     -0.258         0.956843 
+
+%Vivek_Kernel_TMP.vs/1552
+     1      0.275     -0.258          4.09931 
+
+%Vivek_Kernel_TMP.vs/1553
+     1      0.275     -0.258         -1.35974 
+
+%Vivek_Kernel_TMP.vs/1554
+     1      0.275     -0.258         -4.57083 
+
+%Vivek_Kernel_TMP.vs/1555
+     1      0.275     -0.258         0.746768 
+
+%Vivek_Kernel_TMP.vs/1556
+     1      0.275     -0.258          -16.628 
+
+%Vivek_Kernel_TMP.vs/1557
+     1      0.275     -0.258         -6.86025 
+
+%Vivek_Kernel_TMP.vs/1558
+     1      0.275     -0.258        -0.695614 
+
+%Vivek_Kernel_TMP.vs/1559
+     1      0.275     -0.258         -5.53256 
+
+%Vivek_Kernel_TMP.vs/1560
+     1      0.275     -0.258         -16.9342 
+
+%Vivek_Kernel_TMP.vs/1561
+     1      0.275     -0.258         -19.2304 
+
+%Vivek_Kernel_TMP.vs/1562
+     1      0.275     -0.258         -12.1865 
+
+%Vivek_Kernel_TMP.vs/1563
+     1      0.275     -0.258         -3.20798 
+
+%Vivek_Kernel_TMP.vs/1564
+     1      0.275     -0.258        -0.773074 
+
+%Vivek_Kernel_TMP.vs/1565
+     1      0.275     -0.258         0.425423 
+
+%Vivek_Kernel_TMP.vs/1566
+     1      0.275     -0.258         -4.21884 
+
+%Vivek_Kernel_TMP.vs/1567
+     1      0.275     -0.258         -11.3958 
+
+%Vivek_Kernel_TMP.vs/1568
+     1      0.275     -0.258         -7.27773 
+
+%Vivek_Kernel_TMP.vs/1569
+     1      0.275     -0.258         -24.8284 
+
+%Vivek_Kernel_TMP.vs/1570
+     1      0.275     -0.258         -14.5339 
+
+%Vivek_Kernel_TMP.vs/1571
+     1      0.275     -0.258         -6.83278 
+
+%Vivek_Kernel_TMP.vs/1572
+     1      0.275     -0.258         -5.70244 
+
+%Vivek_Kernel_TMP.vs/1573
+     1      0.275     -0.258         -4.31103 
+
+%Vivek_Kernel_TMP.vs/1574
+     1      0.275     -0.258         -14.9242 
+
+%Vivek_Kernel_TMP.vs/1575
+     1      0.275     -0.258         -23.3858 
+
+%Vivek_Kernel_TMP.vs/1576
+     1      0.275     -0.258         -25.0568 
+
+%Vivek_Kernel_TMP.vs/1577
+     1      0.275     -0.258         -15.8063 
+
+%Vivek_Kernel_TMP.vs/1578
+     1      0.275     -0.258         -8.63543 
+
+%Vivek_Kernel_TMP.vs/1579
+     1      0.275     -0.258         -12.1955 
+
+%Vivek_Kernel_TMP.vs/1580
+     1      0.275     -0.258         -20.3225 
+
+%Vivek_Kernel_TMP.vs/1581
+     1      0.275     -0.258         -19.8964 
+
+%Vivek_Kernel_TMP.vs/1582
+     1      0.275     -0.258         -34.0678 
+
+%Vivek_Kernel_TMP.vs/1583
+     1      0.275     -0.258          -27.232 
+
+%Vivek_Kernel_TMP.vs/1584
+     1      0.275     -0.258         -11.0477 
+
+%Vivek_Kernel_TMP.vs/1585
+     1      0.275     -0.258         -9.38375 
+
+%Vivek_Kernel_TMP.vs/1586
+     1      0.275     -0.258         -7.94273 
+
+%Vivek_Kernel_TMP.vs/1587
+     1      0.275     -0.258         -5.78902 
+
+%Vivek_Kernel_TMP.vs/1588
+     1      0.275     -0.258         -8.70736 
+
+%Vivek_Kernel_TMP.vs/1589
+     1      0.275     -0.258         -20.1707 
+
+%Vivek_Kernel_TMP.vs/1590
+     1      0.275     -0.258         -30.4754 
+
+%Vivek_Kernel_TMP.vs/1591
+     1      0.275     -0.258         -33.5432 
+
+%Vivek_Kernel_TMP.vs/1592
+     1      0.275     -0.258         -26.3028 
+
+%Vivek_Kernel_TMP.vs/1593
+     1      0.275     -0.258         -29.3858 
+
+%Vivek_Kernel_TMP.vs/1594
+     1      0.275     -0.258         -27.6981 
+
+%Vivek_Kernel_TMP.vs/1595
+     1      0.275     -0.258         -49.8902 
+
+%Vivek_Kernel_TMP.vs/1596
+     1      0.275     -0.258         -29.7881 
+
+%Vivek_Kernel_TMP.vs/1597
+     1      0.275     -0.258         -12.2836 
+
+%Vivek_Kernel_TMP.vs/1598
+     1      0.275     -0.258          -4.2636 
+
+%Vivek_Kernel_TMP.vs/1599
+     1      0.275     -0.258         -2.23733 
+
+%Vivek_Kernel_TMP.vs/1600
+     1      0.275     -0.258         -2.50874 
+
+%Vivek_Kernel_TMP.vs/1601
+     1      0.275     -0.258         -3.33103 
+
+%Vivek_Kernel_TMP.vs/1602
+     1      0.275     -0.258         -2.36861 
+
+%Vivek_Kernel_TMP.vs/1603
+     1      0.275     -0.258         -6.60328 
+
+%Vivek_Kernel_TMP.vs/1604
+     1      0.275     -0.258         -18.0134 
+
+%Vivek_Kernel_TMP.vs/1605
+     1      0.275     -0.258         -40.3859 
+
+%Vivek_Kernel_TMP.vs/1606
+     1      0.275     -0.258         -50.3412 
+
+%Vivek_Kernel_TMP.vs/1607
+     1      0.275     -0.258         -39.8455 
+
+%Vivek_Kernel_TMP.vs/1608
+     1      0.275     -0.258         -60.0636 
+
+%Vivek_Kernel_TMP.vs/1609
+     1      0.275     -0.258         -51.7388 
+
+%Vivek_Kernel_TMP.vs/1610
+     1      0.275     -0.258         -24.9557 
+
+%Vivek_Kernel_TMP.vs/1611
+     1      0.275     -0.258         -6.26781 
+
+%Vivek_Kernel_TMP.vs/1612
+     1      0.275     -0.258        -0.239182 
+
+%Vivek_Kernel_TMP.vs/1613
+     1      0.275     -0.258        -0.690005 
+
+%Vivek_Kernel_TMP.vs/1614
+     1      0.275     -0.258         -0.62185 
+
+%Vivek_Kernel_TMP.vs/1615
+     1      0.275     -0.258         -1.37479 
+
+%Vivek_Kernel_TMP.vs/1616
+     1      0.275     -0.258        -0.952999 
+
+%Vivek_Kernel_TMP.vs/1617
+     1      0.275     -0.258         -4.27844 
+
+%Vivek_Kernel_TMP.vs/1618
+     1      0.275     -0.258         -16.2893 
+
+%Vivek_Kernel_TMP.vs/1619
+     1      0.275     -0.258          -43.921 
+
+%Vivek_Kernel_TMP.vs/1620
+     1      0.275     -0.258         -59.2962 
+
+%Vivek_Kernel_TMP.vs/1621
+     1      0.275     -0.258         -44.5727 
+
+%Vivek_Kernel_TMP.vs/1622
+     1      0.275     -0.258         -51.4457 
+
+%Vivek_Kernel_TMP.vs/1623
+     1      0.275     -0.258         -44.8766 
+
+%Vivek_Kernel_TMP.vs/1624
+     1      0.275     -0.258         -30.2803 
+
+%Vivek_Kernel_TMP.vs/1625
+     1      0.275     -0.258         -19.9327 
+
+%Vivek_Kernel_TMP.vs/1626
+     1      0.275     -0.258         -9.13814 
+
+%Vivek_Kernel_TMP.vs/1627
+     1      0.275     -0.258         -5.44893 
+
+%Vivek_Kernel_TMP.vs/1628
+     1      0.275     -0.258         -6.87862 
+
+%Vivek_Kernel_TMP.vs/1629
+     1      0.275     -0.258         -4.65669 
+
+%Vivek_Kernel_TMP.vs/1630
+     1      0.275     -0.258         -8.31021 
+
+%Vivek_Kernel_TMP.vs/1631
+     1      0.275     -0.258           -12.36 
+
+%Vivek_Kernel_TMP.vs/1632
+     1      0.275     -0.258         -29.2964 
+
+%Vivek_Kernel_TMP.vs/1633
+     1      0.275     -0.258         -44.6454 
+
+%Vivek_Kernel_TMP.vs/1634
+     1      0.275     -0.258         -36.0365 
+
+%Vivek_Kernel_TMP.vs/1635
+     1      0.275     -0.258         -36.1229 
+
+%Vivek_Kernel_TMP.vs/1636
+     1      0.275     -0.258         -26.7235 
+
+%Vivek_Kernel_TMP.vs/1637
+     1      0.275     -0.258         -24.1416 
+
+%Vivek_Kernel_TMP.vs/1638
+     1      0.275     -0.258         -30.0779 
+
+%Vivek_Kernel_TMP.vs/1639
+     1      0.275     -0.258         -23.5669 
+
+%Vivek_Kernel_TMP.vs/1640
+     1      0.275     -0.258         -13.6987 
+
+%Vivek_Kernel_TMP.vs/1641
+     1      0.275     -0.258         -6.09859 
+
+%Vivek_Kernel_TMP.vs/1642
+     1      0.275     -0.258         -6.95702 
+
+%Vivek_Kernel_TMP.vs/1643
+     1      0.275     -0.258         -8.75424 
+
+%Vivek_Kernel_TMP.vs/1644
+     1      0.275     -0.258         -13.0168 
+
+%Vivek_Kernel_TMP.vs/1645
+     1      0.275     -0.258         -25.8352 
+
+%Vivek_Kernel_TMP.vs/1646
+     1      0.275     -0.258         -35.8632 
+
+%Vivek_Kernel_TMP.vs/1647
+     1      0.275     -0.258          -25.964 
+
+%Vivek_Kernel_TMP.vs/1648
+     1      0.275     -0.258         -26.4349 
+
+%Vivek_Kernel_TMP.vs/1649
+     1      0.275     -0.258         -16.0822 
+
+%Vivek_Kernel_TMP.vs/1650
+     1      0.275     -0.258         -6.22908 
+
+%Vivek_Kernel_TMP.vs/1651
+     1      0.275     -0.258         -9.10738 
+
+%Vivek_Kernel_TMP.vs/1652
+     1      0.275     -0.258         -14.6761 
+
+%Vivek_Kernel_TMP.vs/1653
+     1      0.275     -0.258         -18.3684 
+
+%Vivek_Kernel_TMP.vs/1654
+     1      0.275     -0.258         -11.3356 
+
+%Vivek_Kernel_TMP.vs/1655
+     1      0.275     -0.258         -5.06705 
+
+%Vivek_Kernel_TMP.vs/1656
+     1      0.275     -0.258        -0.524007 
+
+%Vivek_Kernel_TMP.vs/1657
+     1      0.275     -0.258         -6.01236 
+
+%Vivek_Kernel_TMP.vs/1658
+     1      0.275     -0.258          -15.122 
+
+%Vivek_Kernel_TMP.vs/1659
+     1      0.275     -0.258         -26.3307 
+
+%Vivek_Kernel_TMP.vs/1660
+     1      0.275     -0.258         -16.3716 
+
+%Vivek_Kernel_TMP.vs/1661
+     1      0.275     -0.258         -20.1466 
+
+%Vivek_Kernel_TMP.vs/1662
+     1      0.275     -0.258         -10.3521 
+
+%Vivek_Kernel_TMP.vs/1663
+     1      0.275     -0.258         -3.23554 
+
+%Vivek_Kernel_TMP.vs/1664
+     1      0.275     -0.258       -0.0310212 
+
+%Vivek_Kernel_TMP.vs/1665
+     1      0.275     -0.258        -0.999558 
+
+%Vivek_Kernel_TMP.vs/1666
+     1      0.275     -0.258         -6.96463 
+
+%Vivek_Kernel_TMP.vs/1667
+     1      0.275     -0.258         -8.62303 
+
+%Vivek_Kernel_TMP.vs/1668
+     1      0.275     -0.258         -11.4869 
+
+%Vivek_Kernel_TMP.vs/1669
+     1      0.275     -0.258         -2.74338 
+
+%Vivek_Kernel_TMP.vs/1670
+     1      0.275     -0.258         0.827615 
+
+%Vivek_Kernel_TMP.vs/1671
+     1      0.275     -0.258         -5.11598 
+
+%Vivek_Kernel_TMP.vs/1672
+     1      0.275     -0.258         -14.5716 
+
+%Vivek_Kernel_TMP.vs/1673
+     1      0.275     -0.258         -3.63891 
+
+%Vivek_Kernel_TMP.vs/1674
+     1      0.275     -0.258         -8.96451 
+
+%Vivek_Kernel_TMP.vs/1675
+     1      0.275     -0.258         -7.85317 
+
+%Vivek_Kernel_TMP.vs/1676
+     1      0.275     -0.258         -1.26611 
+
+%Vivek_Kernel_TMP.vs/1677
+     1      0.275     -0.258         -1.11584 
+
+%Vivek_Kernel_TMP.vs/1678
+     1      0.275     -0.258        -0.927418 
+
+%Vivek_Kernel_TMP.vs/1679
+     1      0.275     -0.258         -4.66996 
+
+%Vivek_Kernel_TMP.vs/1680
+     1      0.275     -0.258         -2.56186 
+
+%Vivek_Kernel_TMP.vs/1681
+     1      0.275     -0.258         -3.29275 
+
+%Vivek_Kernel_TMP.vs/1682
+     1      0.275     -0.258         -5.70377 
+
+%Vivek_Kernel_TMP.vs/1683
+     1      0.275     -0.258         -2.56818 
+
+%Vivek_Kernel_TMP.vs/1684
+     1      0.275     -0.258         0.912812 
+
+%Vivek_Kernel_TMP.vs/1685
+     1      0.275     -0.258         -2.86574 
+
+%Vivek_Kernel_TMP.vs/1686
+     1      0.275     -0.258        0.0636694 
+
+%Vivek_Kernel_TMP.vs/1687
+     1      0.275     -0.258       -0.0261722 
+
+%Vivek_Kernel_TMP.vs/1688
+     1      0.275     -0.258          3.48044 
+
+%Vivek_Kernel_TMP.vs/1689
+     1      0.275     -0.258           4.3458 
+
+%Vivek_Kernel_TMP.vs/1690
+     1      0.275     -0.258          3.25015 
+
+%Vivek_Kernel_TMP.vs/1691
+     1      0.275     -0.258         -1.46462 
+
+%Vivek_Kernel_TMP.vs/1692
+     1      0.275     -0.258          0.80976 
+
+%Vivek_Kernel_TMP.vs/1693
+     1      0.275     -0.258        -0.548681 
+
+%Vivek_Kernel_TMP.vs/1694
+     1      0.275     -0.258          1.10511 
+
+%Vivek_Kernel_TMP.vs/1695
+     1      0.275     -0.258        -0.786152 
+
+%Vivek_Kernel_TMP.vs/1696
+     1      0.275     -0.258          3.64722 
+
+%Vivek_Kernel_TMP.vs/1697
+     1      0.275     -0.258          3.37878 
+
+%Vivek_Kernel_TMP.vs/1698
+     1      0.275     -0.258         -1.92911 
+
+%Vivek_Kernel_TMP.vs/1699
+     1      0.275     -0.258          1.04474 
+
+%Vivek_Kernel_TMP.vs/1700
+     1      0.275     -0.258          1.74762 
+
+%Vivek_Kernel_TMP.vs/1701
+     1      0.275     -0.258          3.86324 
+
+%Vivek_Kernel_TMP.vs/1702
+     1      0.275     -0.258         0.246099 
+
+%Vivek_Kernel_TMP.vs/1703
+     1      0.275     -0.258          1.93188 
+
+%Vivek_Kernel_TMP.vs/1704
+     1      0.275     -0.258          1.31086 
+
+%Vivek_Kernel_TMP.vs/1705
+     1      0.275     -0.258          1.28756 
+
+%Vivek_Kernel_TMP.vs/1706
+     1      0.275     -0.258          2.27403 
+
+%Vivek_Kernel_TMP.vs/1707
+     1      0.275     -0.258          5.30931 
+
+%Vivek_Kernel_TMP.vs/1708
+     1      0.275     -0.258          3.77084 
+
+%Vivek_Kernel_TMP.vs/1709
+     1      0.275     -0.258          3.30204 
+
+%Vivek_Kernel_TMP.vs/1710
+     1      0.275     -0.258          3.01104 
+
+%Vivek_Kernel_TMP.vs/1711
+     1      0.275     -0.258          5.39419 
+
+%Vivek_Kernel_TMP.vs/1712
+     1      0.275     -0.258         -6.30709 
+
+%Vivek_Kernel_TMP.vs/1713
+     1      0.275     -0.258          3.36598 
+
+%Vivek_Kernel_TMP.vs/1714
+     1      0.275     -0.258          3.61962 
+
+%Vivek_Kernel_TMP.vs/1715
+     1      0.275     -0.258         -6.06107 
+
+%Vivek_Kernel_TMP.vs/1716
+     1      0.275     -0.258         -9.70295 
+
+%Vivek_Kernel_TMP.vs/1717
+     1      0.275     -0.258          -9.2838 
+
+%Vivek_Kernel_TMP.vs/1718
+     1      0.275     -0.258         -1.58284 
+
+%Vivek_Kernel_TMP.vs/1719
+     1      0.275     -0.258          1.76046 
+
+%Vivek_Kernel_TMP.vs/1720
+     1      0.275     -0.258         -1.53695 
+
+%Vivek_Kernel_TMP.vs/1721
+     1      0.275     -0.258          2.90354 
+
+%Vivek_Kernel_TMP.vs/1722
+     1      0.275     -0.258          1.56726 
+
+%Vivek_Kernel_TMP.vs/1723
+     1      0.275     -0.258         0.980467 
+
+%Vivek_Kernel_TMP.vs/1724
+     1      0.275     -0.258          2.80361 
+
+%Vivek_Kernel_TMP.vs/1725
+     1      0.275     -0.258         -11.9527 
+
+%Vivek_Kernel_TMP.vs/1726
+     1      0.275     -0.258         -6.76484 
+
+%Vivek_Kernel_TMP.vs/1727
+     1      0.275     -0.258         -1.51442 
+
+%Vivek_Kernel_TMP.vs/1728
+     1      0.275     -0.258          1.40908 
+
+%Vivek_Kernel_TMP.vs/1729
+     1      0.275     -0.258         -6.66822 
+
+%Vivek_Kernel_TMP.vs/1730
+     1      0.275     -0.258         -17.9935 
+
+%Vivek_Kernel_TMP.vs/1731
+     1      0.275     -0.258         -18.2869 
+
+%Vivek_Kernel_TMP.vs/1732
+     1      0.275     -0.258         -10.2306 
+
+%Vivek_Kernel_TMP.vs/1733
+     1      0.275     -0.258         -3.81982 
+
+%Vivek_Kernel_TMP.vs/1734
+     1      0.275     -0.258         -0.22164 
+
+%Vivek_Kernel_TMP.vs/1735
+     1      0.275     -0.258          -6.1555 
+
+%Vivek_Kernel_TMP.vs/1736
+     1      0.275     -0.258         -7.14656 
+
+%Vivek_Kernel_TMP.vs/1737
+     1      0.275     -0.258         -4.89631 
+
+%Vivek_Kernel_TMP.vs/1738
+     1      0.275     -0.258         -22.5362 
+
+%Vivek_Kernel_TMP.vs/1739
+     1      0.275     -0.258         -20.2623 
+
+%Vivek_Kernel_TMP.vs/1740
+     1      0.275     -0.258         -11.1278 
+
+%Vivek_Kernel_TMP.vs/1741
+     1      0.275     -0.258         -1.98705 
+
+%Vivek_Kernel_TMP.vs/1742
+     1      0.275     -0.258         -1.71813 
+
+%Vivek_Kernel_TMP.vs/1743
+     1      0.275     -0.258         -4.13759 
+
+%Vivek_Kernel_TMP.vs/1744
+     1      0.275     -0.258         -12.5265 
+
+%Vivek_Kernel_TMP.vs/1745
+     1      0.275     -0.258         -21.2409 
+
+%Vivek_Kernel_TMP.vs/1746
+     1      0.275     -0.258         -22.3302 
+
+%Vivek_Kernel_TMP.vs/1747
+     1      0.275     -0.258         -14.4643 
+
+%Vivek_Kernel_TMP.vs/1748
+     1      0.275     -0.258          -13.686 
+
+%Vivek_Kernel_TMP.vs/1749
+     1      0.275     -0.258         -17.1163 
+
+%Vivek_Kernel_TMP.vs/1750
+     1      0.275     -0.258         -16.3958 
+
+%Vivek_Kernel_TMP.vs/1751
+     1      0.275     -0.258         -33.1586 
+
+%Vivek_Kernel_TMP.vs/1752
+     1      0.275     -0.258         -29.9628 
+
+%Vivek_Kernel_TMP.vs/1753
+     1      0.275     -0.258         -16.0046 
+
+%Vivek_Kernel_TMP.vs/1754
+     1      0.275     -0.258         -7.34848 
+
+%Vivek_Kernel_TMP.vs/1755
+     1      0.275     -0.258         -2.99614 
+
+%Vivek_Kernel_TMP.vs/1756
+     1      0.275     -0.258         -4.01874 
+
+%Vivek_Kernel_TMP.vs/1757
+     1      0.275     -0.258         -3.33566 
+
+%Vivek_Kernel_TMP.vs/1758
+     1      0.275     -0.258         -8.45671 
+
+%Vivek_Kernel_TMP.vs/1759
+     1      0.275     -0.258         -15.9298 
+
+%Vivek_Kernel_TMP.vs/1760
+     1      0.275     -0.258          -24.741 
+
+%Vivek_Kernel_TMP.vs/1761
+     1      0.275     -0.258          -28.263 
+
+%Vivek_Kernel_TMP.vs/1762
+     1      0.275     -0.258         -26.9356 
+
+%Vivek_Kernel_TMP.vs/1763
+     1      0.275     -0.258          -30.955 
+
+%Vivek_Kernel_TMP.vs/1764
+     1      0.275     -0.258          -48.578 
+
+%Vivek_Kernel_TMP.vs/1765
+     1      0.275     -0.258         -46.0966 
+
+%Vivek_Kernel_TMP.vs/1766
+     1      0.275     -0.258         -26.5384 
+
+%Vivek_Kernel_TMP.vs/1767
+     1      0.275     -0.258         -9.28127 
+
+%Vivek_Kernel_TMP.vs/1768
+     1      0.275     -0.258         -2.05865 
+
+%Vivek_Kernel_TMP.vs/1769
+     1      0.275     -0.258          1.19178 
+
+%Vivek_Kernel_TMP.vs/1770
+     1      0.275     -0.258          1.12549 
+
+%Vivek_Kernel_TMP.vs/1771
+     1      0.275     -0.258          -3.4842 
+
+%Vivek_Kernel_TMP.vs/1772
+     1      0.275     -0.258         -3.52538 
+
+%Vivek_Kernel_TMP.vs/1773
+     1      0.275     -0.258         -5.24545 
+
+%Vivek_Kernel_TMP.vs/1774
+     1      0.275     -0.258         -18.5924 
+
+%Vivek_Kernel_TMP.vs/1775
+     1      0.275     -0.258         -37.1032 
+
+%Vivek_Kernel_TMP.vs/1776
+     1      0.275     -0.258         -45.1492 
+
+%Vivek_Kernel_TMP.vs/1777
+     1      0.275     -0.258         -38.1407 
+
+%Vivek_Kernel_TMP.vs/1778
+     1      0.275     -0.258         -56.7382 
+
+%Vivek_Kernel_TMP.vs/1779
+     1      0.275     -0.258          -51.085 
+
+%Vivek_Kernel_TMP.vs/1780
+     1      0.275     -0.258         -23.1068 
+
+%Vivek_Kernel_TMP.vs/1781
+     1      0.275     -0.258           -5.537 
+
+%Vivek_Kernel_TMP.vs/1782
+     1      0.275     -0.258         -1.24603 
+
+%Vivek_Kernel_TMP.vs/1783
+     1      0.275     -0.258         0.177745 
+
+%Vivek_Kernel_TMP.vs/1784
+     1      0.275     -0.258          -1.3423 
+
+%Vivek_Kernel_TMP.vs/1785
+     1      0.275     -0.258         -2.47445 
+
+%Vivek_Kernel_TMP.vs/1786
+     1      0.275     -0.258         -0.98063 
+
+%Vivek_Kernel_TMP.vs/1787
+     1      0.275     -0.258         -4.57677 
+
+%Vivek_Kernel_TMP.vs/1788
+     1      0.275     -0.258          -16.986 
+
+%Vivek_Kernel_TMP.vs/1789
+     1      0.275     -0.258         -40.3096 
+
+%Vivek_Kernel_TMP.vs/1790
+     1      0.275     -0.258         -22.8884 
+
+%Vivek_Kernel_TMP.vs/1791
+     1      0.275     -0.258         -38.6277 
+
+%Vivek_Kernel_TMP.vs/1792
+     1      0.275     -0.258         -44.8608 
+
+%Vivek_Kernel_TMP.vs/1793
+     1      0.275     -0.258         -38.4764 
+
+%Vivek_Kernel_TMP.vs/1794
+     1      0.275     -0.258         -26.2907 
+
+%Vivek_Kernel_TMP.vs/1795
+     1      0.275     -0.258         -13.1497 
+
+%Vivek_Kernel_TMP.vs/1796
+     1      0.275     -0.258         -5.53374 
+
+%Vivek_Kernel_TMP.vs/1797
+     1      0.275     -0.258         -3.75072 
+
+%Vivek_Kernel_TMP.vs/1798
+     1      0.275     -0.258         -3.38624 
+
+%Vivek_Kernel_TMP.vs/1799
+     1      0.275     -0.258         -5.68858 
+
+%Vivek_Kernel_TMP.vs/1800
+     1      0.275     -0.258         -8.14366 
+
+%Vivek_Kernel_TMP.vs/1801
+     1      0.275     -0.258         -12.1828 
+
+%Vivek_Kernel_TMP.vs/1802
+     1      0.275     -0.258         -28.3735 
+
+%Vivek_Kernel_TMP.vs/1803
+     1      0.275     -0.258         -18.6452 
+
+%Vivek_Kernel_TMP.vs/1804
+     1      0.275     -0.258         -31.0706 
+
+%Vivek_Kernel_TMP.vs/1805
+     1      0.275     -0.258         -29.5368 
+
+%Vivek_Kernel_TMP.vs/1806
+     1      0.275     -0.258         -24.3009 
+
+%Vivek_Kernel_TMP.vs/1807
+     1      0.275     -0.258         -26.0034 
+
+%Vivek_Kernel_TMP.vs/1808
+     1      0.275     -0.258         -25.0535 
+
+%Vivek_Kernel_TMP.vs/1809
+     1      0.275     -0.258         -16.3029 
+
+%Vivek_Kernel_TMP.vs/1810
+     1      0.275     -0.258         -7.72964 
+
+%Vivek_Kernel_TMP.vs/1811
+     1      0.275     -0.258         -5.47134 
+
+%Vivek_Kernel_TMP.vs/1812
+     1      0.275     -0.258         -4.96052 
+
+%Vivek_Kernel_TMP.vs/1813
+     1      0.275     -0.258         -6.86757 
+
+%Vivek_Kernel_TMP.vs/1814
+     1      0.275     -0.258         -14.0277 
+
+%Vivek_Kernel_TMP.vs/1815
+     1      0.275     -0.258         -25.4156 
+
+%Vivek_Kernel_TMP.vs/1816
+     1      0.275     -0.258         -16.6261 
+
+%Vivek_Kernel_TMP.vs/1817
+     1      0.275     -0.258         -26.1396 
+
+%Vivek_Kernel_TMP.vs/1818
+     1      0.275     -0.258         -22.9555 
+
+%Vivek_Kernel_TMP.vs/1819
+     1      0.275     -0.258         -16.0938 
+
+%Vivek_Kernel_TMP.vs/1820
+     1      0.275     -0.258         -10.0545 
+
+%Vivek_Kernel_TMP.vs/1821
+     1      0.275     -0.258         -13.0995 
+
+%Vivek_Kernel_TMP.vs/1822
+     1      0.275     -0.258         -16.9194 
+
+%Vivek_Kernel_TMP.vs/1823
+     1      0.275     -0.258         -15.5736 
+
+%Vivek_Kernel_TMP.vs/1824
+     1      0.275     -0.258         -6.75838 
+
+%Vivek_Kernel_TMP.vs/1825
+     1      0.275     -0.258         -1.67886 
+
+%Vivek_Kernel_TMP.vs/1826
+     1      0.275     -0.258         -2.38411 
+
+%Vivek_Kernel_TMP.vs/1827
+     1      0.275     -0.258         -6.80683 
+
+%Vivek_Kernel_TMP.vs/1828
+     1      0.275     -0.258         -15.9986 
+
+%Vivek_Kernel_TMP.vs/1829
+     1      0.275     -0.258         -4.92623 
+
+%Vivek_Kernel_TMP.vs/1830
+     1      0.275     -0.258         -18.0767 
+
+%Vivek_Kernel_TMP.vs/1831
+     1      0.275     -0.258         -16.9331 
+
+%Vivek_Kernel_TMP.vs/1832
+     1      0.275     -0.258         -7.53375 
+
+%Vivek_Kernel_TMP.vs/1833
+     1      0.275     -0.258         -4.55078 
+
+%Vivek_Kernel_TMP.vs/1834
+     1      0.275     -0.258         -2.45303 
+
+%Vivek_Kernel_TMP.vs/1835
+     1      0.275     -0.258         -6.91968 
+
+%Vivek_Kernel_TMP.vs/1836
+     1      0.275     -0.258          -6.1989 
+
+%Vivek_Kernel_TMP.vs/1837
+     1      0.275     -0.258         -8.06692 
+
+%Vivek_Kernel_TMP.vs/1838
+     1      0.275     -0.258         -5.95056 
+
+%Vivek_Kernel_TMP.vs/1839
+     1      0.275     -0.258          1.87533 
+
+%Vivek_Kernel_TMP.vs/1840
+     1      0.275     -0.258        0.0585002 
+
+%Vivek_Kernel_TMP.vs/1841
+     1      0.275     -0.258         -5.11194 
+
+%Vivek_Kernel_TMP.vs/1842
+     1      0.275     -0.258          1.62142 
+
+%Vivek_Kernel_TMP.vs/1843
+     1      0.275     -0.258         -4.07172 
+
+%Vivek_Kernel_TMP.vs/1844
+     1      0.275     -0.258         -8.34517 
+
+%Vivek_Kernel_TMP.vs/1845
+     1      0.275     -0.258         -6.41467 
+
+%Vivek_Kernel_TMP.vs/1846
+     1      0.275     -0.258           -1.763 
+
+%Vivek_Kernel_TMP.vs/1847
+     1      0.275     -0.258         -1.12385 
+
+%Vivek_Kernel_TMP.vs/1848
+     1      0.275     -0.258         -1.98092 
+
+%Vivek_Kernel_TMP.vs/1849
+     1      0.275     -0.258         -2.49494 
+
+%Vivek_Kernel_TMP.vs/1850
+     1      0.275     -0.258         -1.62384 
+
+%Vivek_Kernel_TMP.vs/1851
+     1      0.275     -0.258         -2.53076 
+
+%Vivek_Kernel_TMP.vs/1852
+     1      0.275     -0.258          0.25963 
+
+%Vivek_Kernel_TMP.vs/1853
+     1      0.275     -0.258          1.93765 
+
+%Vivek_Kernel_TMP.vs/1854
+     1      0.275     -0.258           2.8855 
+
+%Vivek_Kernel_TMP.vs/1855
+     1      0.275     -0.258          2.55914 
+
+%Vivek_Kernel_TMP.vs/1856
+     1      0.275     -0.258         -1.45874 
+
+%Vivek_Kernel_TMP.vs/1857
+     1      0.275     -0.258          1.83795 
+
+%Vivek_Kernel_TMP.vs/1858
+     1      0.275     -0.258          7.36355 
+
+%Vivek_Kernel_TMP.vs/1859
+     1      0.275     -0.258          7.27832 
+
+%Vivek_Kernel_TMP.vs/1860
+     1      0.275     -0.258         -1.12549 
+
+%Vivek_Kernel_TMP.vs/1861
+     1      0.275     -0.258           1.5211 
+
+%Vivek_Kernel_TMP.vs/1862
+     1      0.275     -0.258          1.42913 
+
+%Vivek_Kernel_TMP.vs/1863
+     1      0.275     -0.258          1.61185 
+
+%Vivek_Kernel_TMP.vs/1864
+     1      0.275     -0.258          1.58498 
+
+%Vivek_Kernel_TMP.vs/1865
+     1      0.275     -0.258         0.797053 
+
+%Vivek_Kernel_TMP.vs/1866
+     1      0.275     -0.258          2.50751 
+
+%Vivek_Kernel_TMP.vs/1867
+     1      0.275     -0.258        -0.306341 
+
+%Vivek_Kernel_TMP.vs/1868
+     1      0.275     -0.258        -0.027464 
+
+%Vivek_Kernel_TMP.vs/1869
+     1      0.275     -0.258          5.96474 
+
+%Vivek_Kernel_TMP.vs/1870
+     1      0.275     -0.258           4.1165 
+
+%Vivek_Kernel_TMP.vs/1871
+     1      0.275     -0.258          4.01165 
+
+%Vivek_Kernel_TMP.vs/1872
+     1      0.275     -0.258        -0.890955 
+
+%Vivek_Kernel_TMP.vs/1873
+     1      0.275     -0.258        0.0962271 
+
+%Vivek_Kernel_TMP.vs/1874
+     1      0.275     -0.258         0.219052 
+
+%Vivek_Kernel_TMP.vs/1875
+     1      0.275     -0.258          2.07843 
+
+%Vivek_Kernel_TMP.vs/1876
+     1      0.275     -0.258          1.59905 
+
+%Vivek_Kernel_TMP.vs/1877
+     1      0.275     -0.258          3.95481 
+
+%Vivek_Kernel_TMP.vs/1878
+     1      0.275     -0.258          3.46536 
+
+%Vivek_Kernel_TMP.vs/1879
+     1      0.275     -0.258          5.58813 
+
+%Vivek_Kernel_TMP.vs/1880
+     1      0.275     -0.258          4.24058 
+
+%Vivek_Kernel_TMP.vs/1881
+     1      0.275     -0.258         -7.46794 
+
+%Vivek_Kernel_TMP.vs/1882
+     1      0.275     -0.258        -0.343103 
+
+%Vivek_Kernel_TMP.vs/1883
+     1      0.275     -0.258          4.35117 
+
+%Vivek_Kernel_TMP.vs/1884
+     1      0.275     -0.258          4.07803 
+
+%Vivek_Kernel_TMP.vs/1885
+     1      0.275     -0.258         -6.32542 
+
+%Vivek_Kernel_TMP.vs/1886
+     1      0.275     -0.258         -10.6718 
+
+%Vivek_Kernel_TMP.vs/1887
+     1      0.275     -0.258         -7.52157 
+
+%Vivek_Kernel_TMP.vs/1888
+     1      0.275     -0.258         -3.14497 
+
+%Vivek_Kernel_TMP.vs/1889
+     1      0.275     -0.258         0.672449 
+
+%Vivek_Kernel_TMP.vs/1890
+     1      0.275     -0.258         -1.45248 
+
+%Vivek_Kernel_TMP.vs/1891
+     1      0.275     -0.258        -0.942033 
+
+%Vivek_Kernel_TMP.vs/1892
+     1      0.275     -0.258        -0.650437 
+
+%Vivek_Kernel_TMP.vs/1893
+     1      0.275     -0.258         0.367507 
+
+%Vivek_Kernel_TMP.vs/1894
+     1      0.275     -0.258         -11.7081 
+
+%Vivek_Kernel_TMP.vs/1895
+     1      0.275     -0.258         -6.64518 
+
+%Vivek_Kernel_TMP.vs/1896
+     1      0.275     -0.258         -2.41107 
+
+%Vivek_Kernel_TMP.vs/1897
+     1      0.275     -0.258          3.38963 
+
+%Vivek_Kernel_TMP.vs/1898
+     1      0.275     -0.258         0.254558 
+
+%Vivek_Kernel_TMP.vs/1899
+     1      0.275     -0.258         -7.30094 
+
+%Vivek_Kernel_TMP.vs/1900
+     1      0.275     -0.258          -15.305 
+
+%Vivek_Kernel_TMP.vs/1901
+     1      0.275     -0.258         -13.4784 
+
+%Vivek_Kernel_TMP.vs/1902
+     1      0.275     -0.258          -6.9831 
+
+%Vivek_Kernel_TMP.vs/1903
+     1      0.275     -0.258         -4.68509 
+
+%Vivek_Kernel_TMP.vs/1904
+     1      0.275     -0.258         -6.91062 
+
+%Vivek_Kernel_TMP.vs/1905
+     1      0.275     -0.258         -7.97918 
+
+%Vivek_Kernel_TMP.vs/1906
+     1      0.275     -0.258         -3.96781 
+
+%Vivek_Kernel_TMP.vs/1907
+     1      0.275     -0.258         -17.5317 
+
+%Vivek_Kernel_TMP.vs/1908
+     1      0.275     -0.258          -16.294 
+
+%Vivek_Kernel_TMP.vs/1909
+     1      0.275     -0.258         -11.5663 
+
+%Vivek_Kernel_TMP.vs/1910
+     1      0.275     -0.258         0.125082 
+
+%Vivek_Kernel_TMP.vs/1911
+     1      0.275     -0.258          2.99235 
+
+%Vivek_Kernel_TMP.vs/1912
+     1      0.275     -0.258         -2.01794 
+
+%Vivek_Kernel_TMP.vs/1913
+     1      0.275     -0.258         -2.46261 
+
+%Vivek_Kernel_TMP.vs/1914
+     1      0.275     -0.258         -11.8737 
+
+%Vivek_Kernel_TMP.vs/1915
+     1      0.275     -0.258         -15.6947 
+
+%Vivek_Kernel_TMP.vs/1916
+     1      0.275     -0.258         -15.8161 
+
+%Vivek_Kernel_TMP.vs/1917
+     1      0.275     -0.258         -12.3656 
+
+%Vivek_Kernel_TMP.vs/1918
+     1      0.275     -0.258         -15.0846 
+
+%Vivek_Kernel_TMP.vs/1919
+     1      0.275     -0.258         -14.1552 
+
+%Vivek_Kernel_TMP.vs/1920
+     1      0.275     -0.258         -28.8077 
+
+%Vivek_Kernel_TMP.vs/1921
+     1      0.275     -0.258         -27.9727 
+
+%Vivek_Kernel_TMP.vs/1922
+     1      0.275     -0.258         -22.0579 
+
+%Vivek_Kernel_TMP.vs/1923
+     1      0.275     -0.258         -8.53796 
+
+%Vivek_Kernel_TMP.vs/1924
+     1      0.275     -0.258         0.181593 
+
+%Vivek_Kernel_TMP.vs/1925
+     1      0.275     -0.258          0.84808 
+
+%Vivek_Kernel_TMP.vs/1926
+     1      0.275     -0.258         0.371113 
+
+%Vivek_Kernel_TMP.vs/1927
+     1      0.275     -0.258           1.6494 
+
+%Vivek_Kernel_TMP.vs/1928
+     1      0.275     -0.258         -4.48989 
+
+%Vivek_Kernel_TMP.vs/1929
+     1      0.275     -0.258         -10.1358 
+
+%Vivek_Kernel_TMP.vs/1930
+     1      0.275     -0.258         -20.7054 
+
+%Vivek_Kernel_TMP.vs/1931
+     1      0.275     -0.258         -24.1575 
+
+%Vivek_Kernel_TMP.vs/1932
+     1      0.275     -0.258         -29.1356 
+
+%Vivek_Kernel_TMP.vs/1933
+     1      0.275     -0.258         -29.2824 
+
+%Vivek_Kernel_TMP.vs/1934
+     1      0.275     -0.258         -42.9878 
+
+%Vivek_Kernel_TMP.vs/1935
+     1      0.275     -0.258         -39.2079 
+
+%Vivek_Kernel_TMP.vs/1936
+     1      0.275     -0.258         -20.6835 
+
+%Vivek_Kernel_TMP.vs/1937
+     1      0.275     -0.258         -3.35224 
+
+%Vivek_Kernel_TMP.vs/1938
+     1      0.275     -0.258         -0.36876 
+
+%Vivek_Kernel_TMP.vs/1939
+     1      0.275     -0.258        -0.445052 
+
+%Vivek_Kernel_TMP.vs/1940
+     1      0.275     -0.258        -0.145441 
+
+%Vivek_Kernel_TMP.vs/1941
+     1      0.275     -0.258          -1.1924 
+
+%Vivek_Kernel_TMP.vs/1942
+     1      0.275     -0.258         -1.92395 
+
+%Vivek_Kernel_TMP.vs/1943
+     1      0.275     -0.258         -4.15355 
+
+%Vivek_Kernel_TMP.vs/1944
+     1      0.275     -0.258         -16.2474 
+
+%Vivek_Kernel_TMP.vs/1945
+     1      0.275     -0.258         -34.8129 
+
+%Vivek_Kernel_TMP.vs/1946
+     1      0.275     -0.258         -10.6719 
+
+%Vivek_Kernel_TMP.vs/1947
+     1      0.275     -0.258         -30.4731 
+
+%Vivek_Kernel_TMP.vs/1948
+     1      0.275     -0.258         -49.1629 
+
+%Vivek_Kernel_TMP.vs/1949
+     1      0.275     -0.258          -42.769 
+
+%Vivek_Kernel_TMP.vs/1950
+     1      0.275     -0.258         -19.1951 
+
+%Vivek_Kernel_TMP.vs/1951
+     1      0.275     -0.258         -1.79352 
+
+%Vivek_Kernel_TMP.vs/1952
+     1      0.275     -0.258          1.32839 
+
+%Vivek_Kernel_TMP.vs/1953
+     1      0.275     -0.258          1.75398 
+
+%Vivek_Kernel_TMP.vs/1954
+     1      0.275     -0.258          3.19038 
+
+%Vivek_Kernel_TMP.vs/1955
+     1      0.275     -0.258         0.837519 
+
+%Vivek_Kernel_TMP.vs/1956
+     1      0.275     -0.258         -1.30904 
+
+%Vivek_Kernel_TMP.vs/1957
+     1      0.275     -0.258         -1.13931 
+
+%Vivek_Kernel_TMP.vs/1958
+     1      0.275     -0.258         -15.8216 
+
+%Vivek_Kernel_TMP.vs/1959
+     1      0.275     -0.258          -7.6067 
+
+%Vivek_Kernel_TMP.vs/1960
+     1      0.275     -0.258         -17.7875 
+
+%Vivek_Kernel_TMP.vs/1961
+     1      0.275     -0.258         -28.1337 
+
+%Vivek_Kernel_TMP.vs/1962
+     1      0.275     -0.258         -37.8423 
+
+%Vivek_Kernel_TMP.vs/1963
+     1      0.275     -0.258           -37.16 
+
+%Vivek_Kernel_TMP.vs/1964
+     1      0.275     -0.258         -21.3275 
+
+%Vivek_Kernel_TMP.vs/1965
+     1      0.275     -0.258         -5.98106 
+
+%Vivek_Kernel_TMP.vs/1966
+     1      0.275     -0.258          1.01888 
+
+%Vivek_Kernel_TMP.vs/1967
+     1      0.275     -0.258          1.22126 
+
+%Vivek_Kernel_TMP.vs/1968
+     1      0.275     -0.258        -0.358172 
+
+%Vivek_Kernel_TMP.vs/1969
+     1      0.275     -0.258         -2.40946 
+
+%Vivek_Kernel_TMP.vs/1970
+     1      0.275     -0.258         -3.36146 
+
+%Vivek_Kernel_TMP.vs/1971
+     1      0.275     -0.258         -9.07931 
+
+%Vivek_Kernel_TMP.vs/1972
+     1      0.275     -0.258         -4.72787 
+
+%Vivek_Kernel_TMP.vs/1973
+     1      0.275     -0.258         -13.3518 
+
+%Vivek_Kernel_TMP.vs/1974
+     1      0.275     -0.258          -22.453 
+
+%Vivek_Kernel_TMP.vs/1975
+     1      0.275     -0.258         -23.4275 
+
+%Vivek_Kernel_TMP.vs/1976
+     1      0.275     -0.258          -24.329 
+
+%Vivek_Kernel_TMP.vs/1977
+     1      0.275     -0.258         -28.4391 
+
+%Vivek_Kernel_TMP.vs/1978
+     1      0.275     -0.258         -19.2565 
+
+%Vivek_Kernel_TMP.vs/1979
+     1      0.275     -0.258         -9.70496 
+
+%Vivek_Kernel_TMP.vs/1980
+     1      0.275     -0.258         -1.23017 
+
+%Vivek_Kernel_TMP.vs/1981
+     1      0.275     -0.258          1.78256 
+
+%Vivek_Kernel_TMP.vs/1982
+     1      0.275     -0.258         -3.04978 
+
+%Vivek_Kernel_TMP.vs/1983
+     1      0.275     -0.258         0.163603 
+
+%Vivek_Kernel_TMP.vs/1984
+     1      0.275     -0.258          -9.2985 
+
+%Vivek_Kernel_TMP.vs/1985
+     1      0.275     -0.258         -4.01828 
+
+%Vivek_Kernel_TMP.vs/1986
+     1      0.275     -0.258         -13.3947 
+
+%Vivek_Kernel_TMP.vs/1987
+     1      0.275     -0.258         -18.9229 
+
+%Vivek_Kernel_TMP.vs/1988
+     1      0.275     -0.258         -17.6144 
+
+%Vivek_Kernel_TMP.vs/1989
+     1      0.275     -0.258         -12.9115 
+
+%Vivek_Kernel_TMP.vs/1990
+     1      0.275     -0.258          -13.794 
+
+%Vivek_Kernel_TMP.vs/1991
+     1      0.275     -0.258         -17.1882 
+
+%Vivek_Kernel_TMP.vs/1992
+     1      0.275     -0.258         -17.5666 
+
+%Vivek_Kernel_TMP.vs/1993
+     1      0.275     -0.258         -7.90211 
+
+%Vivek_Kernel_TMP.vs/1994
+     1      0.275     -0.258         0.323564 
+
+%Vivek_Kernel_TMP.vs/1995
+     1      0.275     -0.258          2.17599 
+
+%Vivek_Kernel_TMP.vs/1996
+     1      0.275     -0.258         0.215542 
+
+%Vivek_Kernel_TMP.vs/1997
+     1      0.275     -0.258          -5.5157 
+
+%Vivek_Kernel_TMP.vs/1998
+     1      0.275     -0.258           3.2425 
+
+%Vivek_Kernel_TMP.vs/1999
+     1      0.275     -0.258         -3.01641 
+
+%Vivek_Kernel_TMP.vs/2000
+     1      0.275     -0.258         -15.6937 
+
+%Vivek_Kernel_TMP.vs/2001
+     1      0.275     -0.258         -14.1211 
+
+%Vivek_Kernel_TMP.vs/2002
+     1      0.275     -0.258         -8.01511 
+
+%Vivek_Kernel_TMP.vs/2003
+     1      0.275     -0.258         -6.37764 
+
+%Vivek_Kernel_TMP.vs/2004
+     1      0.275     -0.258          -9.4468 
+
+%Vivek_Kernel_TMP.vs/2005
+     1      0.275     -0.258         -10.8583 
+
+%Vivek_Kernel_TMP.vs/2006
+     1      0.275     -0.258         -7.60683 
+
+%Vivek_Kernel_TMP.vs/2007
+     1      0.275     -0.258         -3.13416 
+
+%Vivek_Kernel_TMP.vs/2008
+     1      0.275     -0.258          1.01044 
+
+%Vivek_Kernel_TMP.vs/2009
+     1      0.275     -0.258          6.44759 
+
+%Vivek_Kernel_TMP.vs/2010
+     1      0.275     -0.258          2.95329 
+
+%Vivek_Kernel_TMP.vs/2011
+     1      0.275     -0.258          2.30434 
+
+%Vivek_Kernel_TMP.vs/2012
+     1      0.275     -0.258          5.42935 
+
+%Vivek_Kernel_TMP.vs/2013
+     1      0.275     -0.258         -2.40322 
+
+%Vivek_Kernel_TMP.vs/2014
+     1      0.275     -0.258         -4.87494 
+
+%Vivek_Kernel_TMP.vs/2015
+     1      0.275     -0.258         -6.14338 
+
+%Vivek_Kernel_TMP.vs/2016
+     1      0.275     -0.258         0.289449 
+
+%Vivek_Kernel_TMP.vs/2017
+     1      0.275     -0.258          1.54916 
+
+%Vivek_Kernel_TMP.vs/2018
+     1      0.275     -0.258         -3.62514 
+
+%Vivek_Kernel_TMP.vs/2019
+     1      0.275     -0.258         -5.77022 
+
+%Vivek_Kernel_TMP.vs/2020
+     1      0.275     -0.258         -6.33748 
+
+%Vivek_Kernel_TMP.vs/2021
+     1      0.275     -0.258         -3.44146 
+
+%Vivek_Kernel_TMP.vs/2022
+     1      0.275     -0.258           1.1282 
+
+%Vivek_Kernel_TMP.vs/2023
+     1      0.275     -0.258          5.10131 
+
+%Vivek_Kernel_TMP.vs/2024
+     1      0.275     -0.258          1.12424 
+
+%Vivek_Kernel_TMP.vs/2025
+     1      0.275     -0.258        -0.203731 
+
+%Vivek_Kernel_TMP.vs/2026
+     1      0.275     -0.258          3.04063 
+
+%Vivek_Kernel_TMP.vs/2027
+     1      0.275     -0.258          6.65834 
+
+%Vivek_Kernel_TMP.vs/2028
+     1      0.275     -0.258          7.84785 
+
+%Vivek_Kernel_TMP.vs/2029
+     1      0.275     -0.258          3.93326 
+
+%Vivek_Kernel_TMP.vs/2030
+     1      0.275     -0.258         0.877446 
+
+%Vivek_Kernel_TMP.vs/2031
+     1      0.275     -0.258        -0.363671 
+
+%Vivek_Kernel_TMP.vs/2032
+     1      0.275     -0.258         -2.03804 
+
+%Vivek_Kernel_TMP.vs/2033
+     1      0.275     -0.258         -3.44819 
+
+%Vivek_Kernel_TMP.vs/2034
+     1      0.275     -0.258          1.44048 
+
+%Vivek_Kernel_TMP.vs/2035
+     1      0.275     -0.258         0.240945 
+
+%Vivek_Kernel_TMP.vs/2036
+     1      0.275     -0.258           1.9891 
+
+%Vivek_Kernel_TMP.vs/2037
+     1      0.275     -0.258           -1.063 
+
+%Vivek_Kernel_TMP.vs/2038
+     1      0.275     -0.258          1.04729 
+
+%Vivek_Kernel_TMP.vs/2039
+     1      0.275     -0.258          4.17463 
+
+%Vivek_Kernel_TMP.vs/2040
+     1      0.275     -0.258          2.19839 
+
+%Vivek_Kernel_TMP.vs/2041
+     1      0.275     -0.258          3.17646 
+
+%Vivek_Kernel_TMP.vs/2042
+     1      0.275     -0.258         -1.83118 
+
+%Vivek_Kernel_TMP.vs/2043
+     1      0.275     -0.258          3.23465 
+
+%Vivek_Kernel_TMP.vs/2044
+     1      0.275     -0.258          2.66215 
+
+%Vivek_Kernel_TMP.vs/2045
+     1      0.275     -0.258          1.53759 
+
+%Vivek_Kernel_TMP.vs/2046
+     1      0.275     -0.258          3.76723 
+
+%Vivek_Kernel_TMP.vs/2047
+     1      0.275     -0.258          4.22233 
+
+%Vivek_Kernel_TMP.vs/2048
+     1      0.275     -0.258          3.39601 
+
+%Vivek_Kernel_TMP.vs/2049
+     1      0.275     -0.258          1.16142 
+
+%Vivek_Kernel_TMP.vs/2050
+     1      0.275     -0.258         -2.91411 
+
+%Vivek_Kernel_TMP.vs/2051
+     1      0.275     -0.258        -0.451956 
+
+%Vivek_Kernel_TMP.vs/2052
+     1      0.275     -0.258          4.25947 
+
+%Vivek_Kernel_TMP.vs/2053
+     1      0.275     -0.258          6.08858 
+
+%Vivek_Kernel_TMP.vs/2054
+     1      0.275     -0.258          3.95428 
+
+%Vivek_Kernel_TMP.vs/2055
+     1      0.275     -0.258         -3.91406 
+
+%Vivek_Kernel_TMP.vs/2056
+     1      0.275     -0.258         -7.89719 
+
+%Vivek_Kernel_TMP.vs/2057
+     1      0.275     -0.258         -5.70205 
+
+%Vivek_Kernel_TMP.vs/2058
+     1      0.275     -0.258          -3.1008 
+
+%Vivek_Kernel_TMP.vs/2059
+     1      0.275     -0.258        -0.730043 
+
+%Vivek_Kernel_TMP.vs/2060
+     1      0.275     -0.258          -2.7559 
+
+%Vivek_Kernel_TMP.vs/2061
+     1      0.275     -0.258         -1.63161 
+
+%Vivek_Kernel_TMP.vs/2062
+     1      0.275     -0.258          1.11314 
+
+%Vivek_Kernel_TMP.vs/2063
+     1      0.275     -0.258         -12.7348 
+
+%Vivek_Kernel_TMP.vs/2064
+     1      0.275     -0.258         -7.42565 
+
+%Vivek_Kernel_TMP.vs/2065
+     1      0.275     -0.258         -0.84064 
+
+%Vivek_Kernel_TMP.vs/2066
+     1      0.275     -0.258           8.5819 
+
+%Vivek_Kernel_TMP.vs/2067
+     1      0.275     -0.258          8.31217 
+
+%Vivek_Kernel_TMP.vs/2068
+     1      0.275     -0.258          2.33118 
+
+%Vivek_Kernel_TMP.vs/2069
+     1      0.275     -0.258         -3.67687 
+
+%Vivek_Kernel_TMP.vs/2070
+     1      0.275     -0.258         -11.2476 
+
+%Vivek_Kernel_TMP.vs/2071
+     1      0.275     -0.258         -8.20324 
+
+%Vivek_Kernel_TMP.vs/2072
+     1      0.275     -0.258         -3.36837 
+
+%Vivek_Kernel_TMP.vs/2073
+     1      0.275     -0.258         -3.78843 
+
+%Vivek_Kernel_TMP.vs/2074
+     1      0.275     -0.258         -8.06984 
+
+%Vivek_Kernel_TMP.vs/2075
+     1      0.275     -0.258          -4.5905 
+
+%Vivek_Kernel_TMP.vs/2076
+     1      0.275     -0.258         -16.1551 
+
+%Vivek_Kernel_TMP.vs/2077
+     1      0.275     -0.258         -16.7799 
+
+%Vivek_Kernel_TMP.vs/2078
+     1      0.275     -0.258         -10.6781 
+
+%Vivek_Kernel_TMP.vs/2079
+     1      0.275     -0.258          2.96586 
+
+%Vivek_Kernel_TMP.vs/2080
+     1      0.275     -0.258          7.59891 
+
+%Vivek_Kernel_TMP.vs/2081
+     1      0.275     -0.258          3.96308 
+
+%Vivek_Kernel_TMP.vs/2082
+     1      0.275     -0.258          6.80009 
+
+%Vivek_Kernel_TMP.vs/2083
+     1      0.275     -0.258          1.04842 
+
+%Vivek_Kernel_TMP.vs/2084
+     1      0.275     -0.258         -2.75701 
+
+%Vivek_Kernel_TMP.vs/2085
+     1      0.275     -0.258         -9.43486 
+
+%Vivek_Kernel_TMP.vs/2086
+     1      0.275     -0.258          -9.0645 
+
+%Vivek_Kernel_TMP.vs/2087
+     1      0.275     -0.258         -11.6723 
+
+%Vivek_Kernel_TMP.vs/2088
+     1      0.275     -0.258         -15.5589 
+
+%Vivek_Kernel_TMP.vs/2089
+     1      0.275     -0.258         -19.6972 
+
+%Vivek_Kernel_TMP.vs/2090
+     1      0.275     -0.258         -25.8698 
+
+%Vivek_Kernel_TMP.vs/2091
+     1      0.275     -0.258         -26.1071 
+
+%Vivek_Kernel_TMP.vs/2092
+     1      0.275     -0.258         -14.6276 
+
+%Vivek_Kernel_TMP.vs/2093
+     1      0.275     -0.258          1.30683 
+
+%Vivek_Kernel_TMP.vs/2094
+     1      0.275     -0.258          4.43703 
+
+%Vivek_Kernel_TMP.vs/2095
+     1      0.275     -0.258          2.64057 
+
+%Vivek_Kernel_TMP.vs/2096
+     1      0.275     -0.258         0.846673 
+
+%Vivek_Kernel_TMP.vs/2097
+     1      0.275     -0.258          1.75328 
+
+%Vivek_Kernel_TMP.vs/2098
+     1      0.275     -0.258         -1.49009 
+
+%Vivek_Kernel_TMP.vs/2099
+     1      0.275     -0.258         -6.49119 
+
+%Vivek_Kernel_TMP.vs/2100
+     1      0.275     -0.258         -12.9299 
+
+%Vivek_Kernel_TMP.vs/2101
+     1      0.275     -0.258          -19.399 
+
+%Vivek_Kernel_TMP.vs/2102
+     1      0.275     -0.258          -8.4383 
+
+%Vivek_Kernel_TMP.vs/2103
+     1      0.275     -0.258         -24.6068 
+
+%Vivek_Kernel_TMP.vs/2104
+     1      0.275     -0.258         -37.0333 
+
+%Vivek_Kernel_TMP.vs/2105
+     1      0.275     -0.258         -33.9348 
+
+%Vivek_Kernel_TMP.vs/2106
+     1      0.275     -0.258         -15.6012 
+
+%Vivek_Kernel_TMP.vs/2107
+     1      0.275     -0.258         -1.02446 
+
+%Vivek_Kernel_TMP.vs/2108
+     1      0.275     -0.258          2.07193 
+
+%Vivek_Kernel_TMP.vs/2109
+     1      0.275     -0.258          2.85551 
+
+%Vivek_Kernel_TMP.vs/2110
+     1      0.275     -0.258          3.55137 
+
+%Vivek_Kernel_TMP.vs/2111
+     1      0.275     -0.258          1.76935 
+
+%Vivek_Kernel_TMP.vs/2112
+     1      0.275     -0.258        -0.837993 
+
+%Vivek_Kernel_TMP.vs/2113
+     1      0.275     -0.258         -3.74722 
+
+%Vivek_Kernel_TMP.vs/2114
+     1      0.275     -0.258          -12.806 
+
+%Vivek_Kernel_TMP.vs/2115
+     1      0.275     -0.258         -1.35952 
+
+%Vivek_Kernel_TMP.vs/2116
+     1      0.275     -0.258         -8.82099 
+
+%Vivek_Kernel_TMP.vs/2117
+     1      0.275     -0.258         -26.4507 
+
+%Vivek_Kernel_TMP.vs/2118
+     1      0.275     -0.258         -42.2634 
+
+%Vivek_Kernel_TMP.vs/2119
+     1      0.275     -0.258         -36.0317 
+
+%Vivek_Kernel_TMP.vs/2120
+     1      0.275     -0.258         -17.5373 
+
+%Vivek_Kernel_TMP.vs/2121
+     1      0.275     -0.258         -4.25496 
+
+%Vivek_Kernel_TMP.vs/2122
+     1      0.275     -0.258          1.10087 
+
+%Vivek_Kernel_TMP.vs/2123
+     1      0.275     -0.258        -0.494516 
+
+%Vivek_Kernel_TMP.vs/2124
+     1      0.275     -0.258         -0.49878 
+
+%Vivek_Kernel_TMP.vs/2125
+     1      0.275     -0.258        -0.104678 
+
+%Vivek_Kernel_TMP.vs/2126
+     1      0.275     -0.258         -2.33139 
+
+%Vivek_Kernel_TMP.vs/2127
+     1      0.275     -0.258           -2.648 
+
+%Vivek_Kernel_TMP.vs/2128
+     1      0.275     -0.258          1.03724 
+
+%Vivek_Kernel_TMP.vs/2129
+     1      0.275     -0.258         -4.09453 
+
+%Vivek_Kernel_TMP.vs/2130
+     1      0.275     -0.258         -11.5949 
+
+%Vivek_Kernel_TMP.vs/2131
+     1      0.275     -0.258         -23.9302 
+
+%Vivek_Kernel_TMP.vs/2132
+     1      0.275     -0.258         -35.5779 
+
+%Vivek_Kernel_TMP.vs/2133
+     1      0.275     -0.258         -34.0557 
+
+%Vivek_Kernel_TMP.vs/2134
+     1      0.275     -0.258         -15.9049 
+
+%Vivek_Kernel_TMP.vs/2135
+     1      0.275     -0.258         -3.70877 
+
+%Vivek_Kernel_TMP.vs/2136
+     1      0.275     -0.258        -0.399006 
+
+%Vivek_Kernel_TMP.vs/2137
+     1      0.275     -0.258          1.05913 
+
+%Vivek_Kernel_TMP.vs/2138
+     1      0.275     -0.258        -0.178635 
+
+%Vivek_Kernel_TMP.vs/2139
+     1      0.275     -0.258         0.474183 
+
+%Vivek_Kernel_TMP.vs/2140
+     1      0.275     -0.258        -0.721443 
+
+%Vivek_Kernel_TMP.vs/2141
+     1      0.275     -0.258          1.08511 
+
+%Vivek_Kernel_TMP.vs/2142
+     1      0.275     -0.258         -3.61218 
+
+%Vivek_Kernel_TMP.vs/2143
+     1      0.275     -0.258         -7.42492 
+
+%Vivek_Kernel_TMP.vs/2144
+     1      0.275     -0.258         -13.6429 
+
+%Vivek_Kernel_TMP.vs/2145
+     1      0.275     -0.258         -17.3659 
+
+%Vivek_Kernel_TMP.vs/2146
+     1      0.275     -0.258         -24.2662 
+
+%Vivek_Kernel_TMP.vs/2147
+     1      0.275     -0.258         -26.2728 
+
+%Vivek_Kernel_TMP.vs/2148
+     1      0.275     -0.258         -13.4269 
+
+%Vivek_Kernel_TMP.vs/2149
+     1      0.275     -0.258         -1.82615 
+
+%Vivek_Kernel_TMP.vs/2150
+     1      0.275     -0.258          1.54157 
+
+%Vivek_Kernel_TMP.vs/2151
+     1      0.275     -0.258          4.16934 
+
+%Vivek_Kernel_TMP.vs/2152
+     1      0.275     -0.258          1.44225 
+
+%Vivek_Kernel_TMP.vs/2153
+     1      0.275     -0.258        -0.973693 
+
+%Vivek_Kernel_TMP.vs/2154
+     1      0.275     -0.258          3.29326 
+
+%Vivek_Kernel_TMP.vs/2155
+     1      0.275     -0.258        -0.788503 
+
+%Vivek_Kernel_TMP.vs/2156
+     1      0.275     -0.258         -8.17945 
+
+%Vivek_Kernel_TMP.vs/2157
+     1      0.275     -0.258         -12.1617 
+
+%Vivek_Kernel_TMP.vs/2158
+     1      0.275     -0.258          -13.979 
+
+%Vivek_Kernel_TMP.vs/2159
+     1      0.275     -0.258         -9.47544 
+
+%Vivek_Kernel_TMP.vs/2160
+     1      0.275     -0.258         -16.2869 
+
+%Vivek_Kernel_TMP.vs/2161
+     1      0.275     -0.258         -21.9478 
+
+%Vivek_Kernel_TMP.vs/2162
+     1      0.275     -0.258         -11.0901 
+
+%Vivek_Kernel_TMP.vs/2163
+     1      0.275     -0.258         -1.36884 
+
+%Vivek_Kernel_TMP.vs/2164
+     1      0.275     -0.258          4.80078 
+
+%Vivek_Kernel_TMP.vs/2165
+     1      0.275     -0.258          4.78775 
+
+%Vivek_Kernel_TMP.vs/2166
+     1      0.275     -0.258          1.05798 
+
+%Vivek_Kernel_TMP.vs/2167
+     1      0.275     -0.258          7.88971 
+
+%Vivek_Kernel_TMP.vs/2168
+     1      0.275     -0.258           5.9081 
+
+%Vivek_Kernel_TMP.vs/2169
+     1      0.275     -0.258         -4.07816 
+
+%Vivek_Kernel_TMP.vs/2170
+     1      0.275     -0.258         -12.4471 
+
+%Vivek_Kernel_TMP.vs/2171
+     1      0.275     -0.258         -11.2152 
+
+%Vivek_Kernel_TMP.vs/2172
+     1      0.275     -0.258         -5.75377 
+
+%Vivek_Kernel_TMP.vs/2173
+     1      0.275     -0.258         -4.40058 
+
+%Vivek_Kernel_TMP.vs/2174
+     1      0.275     -0.258         -11.9339 
+
+%Vivek_Kernel_TMP.vs/2175
+     1      0.275     -0.258         -14.5069 
+
+%Vivek_Kernel_TMP.vs/2176
+     1      0.275     -0.258         -11.0023 
+
+%Vivek_Kernel_TMP.vs/2177
+     1      0.275     -0.258         -2.03548 
+
+%Vivek_Kernel_TMP.vs/2178
+     1      0.275     -0.258          2.26972 
+
+%Vivek_Kernel_TMP.vs/2179
+     1      0.275     -0.258          6.20132 
+
+%Vivek_Kernel_TMP.vs/2180
+     1      0.275     -0.258          2.76015 
+
+%Vivek_Kernel_TMP.vs/2181
+     1      0.275     -0.258          7.06038 
+
+%Vivek_Kernel_TMP.vs/2182
+     1      0.275     -0.258          6.34396 
+
+%Vivek_Kernel_TMP.vs/2183
+     1      0.275     -0.258         -1.46485 
+
+%Vivek_Kernel_TMP.vs/2184
+     1      0.275     -0.258         -4.28281 
+
+%Vivek_Kernel_TMP.vs/2185
+     1      0.275     -0.258         -4.37225 
+
+%Vivek_Kernel_TMP.vs/2186
+     1      0.275     -0.258         -2.30632 
+
+%Vivek_Kernel_TMP.vs/2187
+     1      0.275     -0.258          -3.6294 
+
+%Vivek_Kernel_TMP.vs/2188
+     1      0.275     -0.258         -4.74152 
+
+%Vivek_Kernel_TMP.vs/2189
+     1      0.275     -0.258         -9.84992 
+
+%Vivek_Kernel_TMP.vs/2190
+     1      0.275     -0.258         -5.82855 
+
+%Vivek_Kernel_TMP.vs/2191
+     1      0.275     -0.258         -1.48435 
+
+%Vivek_Kernel_TMP.vs/2192
+     1      0.275     -0.258          2.50469 
+
+%Vivek_Kernel_TMP.vs/2193
+     1      0.275     -0.258        0.0357982 
+
+%Vivek_Kernel_TMP.vs/2194
+     1      0.275     -0.258          3.12672 
+
+%Vivek_Kernel_TMP.vs/2195
+     1      0.275     -0.258        -0.409348 
+
+%Vivek_Kernel_TMP.vs/2196
+     1      0.275     -0.258        -0.160938 
+
+%Vivek_Kernel_TMP.vs/2197
+     1      0.275     -0.258          4.46974 
+
+%Vivek_Kernel_TMP.vs/2198
+     1      0.275     -0.258           4.6832 
+
+%Vivek_Kernel_TMP.vs/2199
+     1      0.275     -0.258          2.73259 
+
+%Vivek_Kernel_TMP.vs/2200
+     1      0.275     -0.258         -2.18456 
+
+%Vivek_Kernel_TMP.vs/2201
+     1      0.275     -0.258          1.03388 
+
+%Vivek_Kernel_TMP.vs/2202
+     1      0.275     -0.258         -1.98109 
+
+%Vivek_Kernel_TMP.vs/2203
+     1      0.275     -0.258         -3.53523 
+
+%Vivek_Kernel_TMP.vs/2204
+     1      0.275     -0.258        -0.481058 
+
+%Vivek_Kernel_TMP.vs/2205
+     1      0.275     -0.258         0.624645 
+
+%Vivek_Kernel_TMP.vs/2206
+     1      0.275     -0.258          2.71963 
+
+%Vivek_Kernel_TMP.vs/2207
+     1      0.275     -0.258          4.05015 
+
+%Vivek_Kernel_TMP.vs/2208
+     1      0.275     -0.258          4.63082 
+
+%Vivek_Kernel_TMP.vs/2209
+     1      0.275     -0.258          6.18435 
+
+%Vivek_Kernel_TMP.vs/2210
+     1      0.275     -0.258          3.26057 
+
+%Vivek_Kernel_TMP.vs/2211
+     1      0.275     -0.258          3.90446 
+
+%Vivek_Kernel_TMP.vs/2212
+     1      0.275     -0.258          2.57851 
+
+%Vivek_Kernel_TMP.vs/2213
+     1      0.275     -0.258          1.53918 
+
+%Vivek_Kernel_TMP.vs/2214
+     1      0.275     -0.258         -1.54437 
+
+%Vivek_Kernel_TMP.vs/2215
+     1      0.275     -0.258        -0.939176 
+
+%Vivek_Kernel_TMP.vs/2216
+     1      0.275     -0.258         -1.29899 
+
+%Vivek_Kernel_TMP.vs/2217
+     1      0.275     -0.258        -0.490663 
+
+%Vivek_Kernel_TMP.vs/2218
+     1      0.275     -0.258         -4.10836 
+
+%Vivek_Kernel_TMP.vs/2219
+     1      0.275     -0.258         0.536859 
+
+%Vivek_Kernel_TMP.vs/2220
+     1      0.275     -0.258          3.17207 
+
+%Vivek_Kernel_TMP.vs/2221
+     1      0.275     -0.258          5.12319 
+
+%Vivek_Kernel_TMP.vs/2222
+     1      0.275     -0.258          6.21631 
+
+%Vivek_Kernel_TMP.vs/2223
+     1      0.275     -0.258          10.5961 
+
+%Vivek_Kernel_TMP.vs/2224
+     1      0.275     -0.258          7.99059 
+
+%Vivek_Kernel_TMP.vs/2225
+     1      0.275     -0.258          4.21532 
+
+%Vivek_Kernel_TMP.vs/2226
+     1      0.275     -0.258          1.26175 
+
+%Vivek_Kernel_TMP.vs/2227
+     1      0.275     -0.258          2.00824 
+
+%Vivek_Kernel_TMP.vs/2228
+     1      0.275     -0.258          3.92228 
+
+%Vivek_Kernel_TMP.vs/2229
+     1      0.275     -0.258          2.23839 
+
+%Vivek_Kernel_TMP.vs/2230
+     1      0.275     -0.258         -1.53715 
+
+%Vivek_Kernel_TMP.vs/2231
+     1      0.275     -0.258        -0.188547 
+
+%Vivek_Kernel_TMP.vs/2232
+     1      0.275     -0.258          -7.2898 
+
+%Vivek_Kernel_TMP.vs/2233
+     1      0.275     -0.258         -4.75434 
+
+%Vivek_Kernel_TMP.vs/2234
+     1      0.275     -0.258         -1.28479 
+
+%Vivek_Kernel_TMP.vs/2235
+     1      0.275     -0.258          6.38354 
+
+%Vivek_Kernel_TMP.vs/2236
+     1      0.275     -0.258          8.57175 
+
+%Vivek_Kernel_TMP.vs/2237
+     1      0.275     -0.258          7.85264 
+
+%Vivek_Kernel_TMP.vs/2238
+     1      0.275     -0.258          7.44018 
+
+%Vivek_Kernel_TMP.vs/2239
+     1      0.275     -0.258          2.89304 
+
+%Vivek_Kernel_TMP.vs/2240
+     1      0.275     -0.258        -0.436512 
+
+%Vivek_Kernel_TMP.vs/2241
+     1      0.275     -0.258         0.418451 
+
+%Vivek_Kernel_TMP.vs/2242
+     1      0.275     -0.258         0.824659 
+
+%Vivek_Kernel_TMP.vs/2243
+     1      0.275     -0.258         -3.45454 
+
+%Vivek_Kernel_TMP.vs/2244
+     1      0.275     -0.258         -4.63924 
+
+%Vivek_Kernel_TMP.vs/2245
+     1      0.275     -0.258         -6.82823 
+
+%Vivek_Kernel_TMP.vs/2246
+     1      0.275     -0.258         -13.6858 
+
+%Vivek_Kernel_TMP.vs/2247
+     1      0.275     -0.258         -14.4951 
+
+%Vivek_Kernel_TMP.vs/2248
+     1      0.275     -0.258         -3.65899 
+
+%Vivek_Kernel_TMP.vs/2249
+     1      0.275     -0.258          2.85422 
+
+%Vivek_Kernel_TMP.vs/2250
+     1      0.275     -0.258          7.47218 
+
+%Vivek_Kernel_TMP.vs/2251
+     1      0.275     -0.258          7.36883 
+
+%Vivek_Kernel_TMP.vs/2252
+     1      0.275     -0.258          6.36894 
+
+%Vivek_Kernel_TMP.vs/2253
+     1      0.275     -0.258          3.62946 
+
+%Vivek_Kernel_TMP.vs/2254
+     1      0.275     -0.258        -0.669653 
+
+%Vivek_Kernel_TMP.vs/2255
+     1      0.275     -0.258         -1.80819 
+
+%Vivek_Kernel_TMP.vs/2256
+     1      0.275     -0.258         -3.74563 
+
+%Vivek_Kernel_TMP.vs/2257
+     1      0.275     -0.258         -10.4866 
+
+%Vivek_Kernel_TMP.vs/2258
+     1      0.275     -0.258         -3.75524 
+
+%Vivek_Kernel_TMP.vs/2259
+     1      0.275     -0.258         -9.17499 
+
+%Vivek_Kernel_TMP.vs/2260
+     1      0.275     -0.258         -24.0285 
+
+%Vivek_Kernel_TMP.vs/2261
+     1      0.275     -0.258         -19.3831 
+
+%Vivek_Kernel_TMP.vs/2262
+     1      0.275     -0.258         -8.13577 
+
+%Vivek_Kernel_TMP.vs/2263
+     1      0.275     -0.258          2.84252 
+
+%Vivek_Kernel_TMP.vs/2264
+     1      0.275     -0.258          5.46091 
+
+%Vivek_Kernel_TMP.vs/2265
+     1      0.275     -0.258          5.19807 
+
+%Vivek_Kernel_TMP.vs/2266
+     1      0.275     -0.258          4.10521 
+
+%Vivek_Kernel_TMP.vs/2267
+     1      0.275     -0.258          3.62206 
+
+%Vivek_Kernel_TMP.vs/2268
+     1      0.275     -0.258        -0.350374 
+
+%Vivek_Kernel_TMP.vs/2269
+     1      0.275     -0.258         -1.72274 
+
+%Vivek_Kernel_TMP.vs/2270
+     1      0.275     -0.258         -4.40508 
+
+%Vivek_Kernel_TMP.vs/2271
+     1      0.275     -0.258         0.692314 
+
+%Vivek_Kernel_TMP.vs/2272
+     1      0.275     -0.258         -3.86417 
+
+%Vivek_Kernel_TMP.vs/2273
+     1      0.275     -0.258         -15.5282 
+
+%Vivek_Kernel_TMP.vs/2274
+     1      0.275     -0.258          -29.655 
+
+%Vivek_Kernel_TMP.vs/2275
+     1      0.275     -0.258         -27.8204 
+
+%Vivek_Kernel_TMP.vs/2276
+     1      0.275     -0.258         -11.6752 
+
+%Vivek_Kernel_TMP.vs/2277
+     1      0.275     -0.258       -0.0962549 
+
+%Vivek_Kernel_TMP.vs/2278
+     1      0.275     -0.258          3.17635 
+
+%Vivek_Kernel_TMP.vs/2279
+     1      0.275     -0.258          1.32603 
+
+%Vivek_Kernel_TMP.vs/2280
+     1      0.275     -0.258          1.94164 
+
+%Vivek_Kernel_TMP.vs/2281
+     1      0.275     -0.258          2.66122 
+
+%Vivek_Kernel_TMP.vs/2282
+     1      0.275     -0.258         0.567147 
+
+%Vivek_Kernel_TMP.vs/2283
+     1      0.275     -0.258        0.0513327 
+
+%Vivek_Kernel_TMP.vs/2284
+     1      0.275     -0.258          1.40291 
+
+%Vivek_Kernel_TMP.vs/2285
+     1      0.275     -0.258         0.135476 
+
+%Vivek_Kernel_TMP.vs/2286
+     1      0.275     -0.258         -4.75834 
+
+%Vivek_Kernel_TMP.vs/2287
+     1      0.275     -0.258         -17.3598 
+
+%Vivek_Kernel_TMP.vs/2288
+     1      0.275     -0.258         -30.6865 
+
+%Vivek_Kernel_TMP.vs/2289
+     1      0.275     -0.258         -30.4152 
+
+%Vivek_Kernel_TMP.vs/2290
+     1      0.275     -0.258         -13.8102 
+
+%Vivek_Kernel_TMP.vs/2291
+     1      0.275     -0.258         -2.01154 
+
+%Vivek_Kernel_TMP.vs/2292
+     1      0.275     -0.258          2.14966 
+
+%Vivek_Kernel_TMP.vs/2293
+     1      0.275     -0.258          1.00533 
+
+%Vivek_Kernel_TMP.vs/2294
+     1      0.275     -0.258          1.06845 
+
+%Vivek_Kernel_TMP.vs/2295
+     1      0.275     -0.258         0.656268 
+
+%Vivek_Kernel_TMP.vs/2296
+     1      0.275     -0.258          3.12071 
+
+%Vivek_Kernel_TMP.vs/2297
+     1      0.275     -0.258          1.17073 
+
+%Vivek_Kernel_TMP.vs/2298
+     1      0.275     -0.258         0.616832 
+
+%Vivek_Kernel_TMP.vs/2299
+     1      0.275     -0.258         -2.04928 
+
+%Vivek_Kernel_TMP.vs/2300
+     1      0.275     -0.258         -6.85312 
+
+%Vivek_Kernel_TMP.vs/2301
+     1      0.275     -0.258         -18.6405 
+
+%Vivek_Kernel_TMP.vs/2302
+     1      0.275     -0.258         -29.1804 
+
+%Vivek_Kernel_TMP.vs/2303
+     1      0.275     -0.258         -27.2067 
+
+%Vivek_Kernel_TMP.vs/2304
+     1      0.275     -0.258         -12.8979 
+
+%Vivek_Kernel_TMP.vs/2305
+     1      0.275     -0.258         -1.70374 
+
+%Vivek_Kernel_TMP.vs/2306
+     1      0.275     -0.258           3.9265 
+
+%Vivek_Kernel_TMP.vs/2307
+     1      0.275     -0.258          1.04771 
+
+%Vivek_Kernel_TMP.vs/2308
+     1      0.275     -0.258          3.42507 
+
+%Vivek_Kernel_TMP.vs/2309
+     1      0.275     -0.258          1.19713 
+
+%Vivek_Kernel_TMP.vs/2310
+     1      0.275     -0.258          1.44468 
+
+%Vivek_Kernel_TMP.vs/2311
+     1      0.275     -0.258            1.254 
+
+%Vivek_Kernel_TMP.vs/2312
+     1      0.275     -0.258        -0.479099 
+
+%Vivek_Kernel_TMP.vs/2313
+     1      0.275     -0.258         -2.83217 
+
+%Vivek_Kernel_TMP.vs/2314
+     1      0.275     -0.258         -5.20979 
+
+%Vivek_Kernel_TMP.vs/2315
+     1      0.275     -0.258         -14.7645 
+
+%Vivek_Kernel_TMP.vs/2316
+     1      0.275     -0.258         -22.7177 
+
+%Vivek_Kernel_TMP.vs/2317
+     1      0.275     -0.258         -24.5735 
+
+%Vivek_Kernel_TMP.vs/2318
+     1      0.275     -0.258         -9.38238 
+
+%Vivek_Kernel_TMP.vs/2319
+     1      0.275     -0.258          1.67193 
+
+%Vivek_Kernel_TMP.vs/2320
+     1      0.275     -0.258          2.92103 
+
+%Vivek_Kernel_TMP.vs/2321
+     1      0.275     -0.258          1.95503 
+
+%Vivek_Kernel_TMP.vs/2322
+     1      0.275     -0.258           1.6356 
+
+%Vivek_Kernel_TMP.vs/2323
+     1      0.275     -0.258           2.1326 
+
+%Vivek_Kernel_TMP.vs/2324
+     1      0.275     -0.258           2.4019 
+
+%Vivek_Kernel_TMP.vs/2325
+     1      0.275     -0.258         -1.60971 
+
+%Vivek_Kernel_TMP.vs/2326
+     1      0.275     -0.258         -2.36676 
+
+%Vivek_Kernel_TMP.vs/2327
+     1      0.275     -0.258         -4.92137 
+
+%Vivek_Kernel_TMP.vs/2328
+     1      0.275     -0.258         -3.98086 
+
+%Vivek_Kernel_TMP.vs/2329
+     1      0.275     -0.258         -11.3507 
+
+%Vivek_Kernel_TMP.vs/2330
+     1      0.275     -0.258         -21.1313 
+
+%Vivek_Kernel_TMP.vs/2331
+     1      0.275     -0.258         -20.3538 
+
+%Vivek_Kernel_TMP.vs/2332
+     1      0.275     -0.258          -11.343 
+
+%Vivek_Kernel_TMP.vs/2333
+     1      0.275     -0.258         -2.19601 
+
+%Vivek_Kernel_TMP.vs/2334
+     1      0.275     -0.258          1.69334 
+
+%Vivek_Kernel_TMP.vs/2335
+     1      0.275     -0.258           2.4856 
+
+%Vivek_Kernel_TMP.vs/2336
+     1      0.275     -0.258          4.59256 
+
+%Vivek_Kernel_TMP.vs/2337
+     1      0.275     -0.258          5.63862 
+
+%Vivek_Kernel_TMP.vs/2338
+     1      0.275     -0.258          2.26576 
+
+%Vivek_Kernel_TMP.vs/2339
+     1      0.275     -0.258         -0.96491 
+
+%Vivek_Kernel_TMP.vs/2340
+     1      0.275     -0.258         -5.75547 
+
+%Vivek_Kernel_TMP.vs/2341
+     1      0.275     -0.258         -5.63323 
+
+%Vivek_Kernel_TMP.vs/2342
+     1      0.275     -0.258         -5.20821 
+
+%Vivek_Kernel_TMP.vs/2343
+     1      0.275     -0.258         -8.47619 
+
+%Vivek_Kernel_TMP.vs/2344
+     1      0.275     -0.258         -15.9164 
+
+%Vivek_Kernel_TMP.vs/2345
+     1      0.275     -0.258         -17.7302 
+
+%Vivek_Kernel_TMP.vs/2346
+     1      0.275     -0.258         -12.7156 
+
+%Vivek_Kernel_TMP.vs/2347
+     1      0.275     -0.258         -7.01896 
+
+%Vivek_Kernel_TMP.vs/2348
+     1      0.275     -0.258         -2.60933 
+
+%Vivek_Kernel_TMP.vs/2349
+     1      0.275     -0.258          3.76528 
+
+%Vivek_Kernel_TMP.vs/2350
+     1      0.275     -0.258          5.22762 
+
+%Vivek_Kernel_TMP.vs/2351
+     1      0.275     -0.258          5.97877 
+
+%Vivek_Kernel_TMP.vs/2352
+     1      0.275     -0.258          6.72031 
+
+%Vivek_Kernel_TMP.vs/2353
+     1      0.275     -0.258        0.0263338 
+
+%Vivek_Kernel_TMP.vs/2354
+     1      0.275     -0.258        -0.689446 
+
+%Vivek_Kernel_TMP.vs/2355
+     1      0.275     -0.258        0.0109109 
+
+%Vivek_Kernel_TMP.vs/2356
+     1      0.275     -0.258         -4.56302 
+
+%Vivek_Kernel_TMP.vs/2357
+     1      0.275     -0.258         -5.64437 
+
+%Vivek_Kernel_TMP.vs/2358
+     1      0.275     -0.258         -11.6655 
+
+%Vivek_Kernel_TMP.vs/2359
+     1      0.275     -0.258         -14.6655 
+
+%Vivek_Kernel_TMP.vs/2360
+     1      0.275     -0.258         -11.7694 
+
+%Vivek_Kernel_TMP.vs/2361
+     1      0.275     -0.258         -8.66394 
+
+%Vivek_Kernel_TMP.vs/2362
+     1      0.275     -0.258          6.99216 
+
+%Vivek_Kernel_TMP.vs/2363
+     1      0.275     -0.258          6.18683 
+
+%Vivek_Kernel_TMP.vs/2364
+     1      0.275     -0.258          7.55133 
+
+%Vivek_Kernel_TMP.vs/2365
+     1      0.275     -0.258          7.06714 
+
+%Vivek_Kernel_TMP.vs/2366
+     1      0.275     -0.258          6.66823 
+
+%Vivek_Kernel_TMP.vs/2367
+     1      0.275     -0.258          4.92236 
+
+%Vivek_Kernel_TMP.vs/2368
+     1      0.275     -0.258          6.28477 
+
+%Vivek_Kernel_TMP.vs/2369
+     1      0.275     -0.258          2.70159 
+
+%Vivek_Kernel_TMP.vs/2370
+     1      0.275     -0.258        -0.867231 
+
+%Vivek_Kernel_TMP.vs/2371
+     1      0.275     -0.258         0.385764 
+
+%Vivek_Kernel_TMP.vs/2372
+     1      0.275     -0.258         -4.27401 
+
+%Vivek_Kernel_TMP.vs/2373
+     1      0.275     -0.258         -4.42023 
+
+%Vivek_Kernel_TMP.vs/2374
+     1      0.275     -0.258         -5.71947 
+
+%Vivek_Kernel_TMP.vs/2375
+     1      0.275     -0.258          5.91209 
+
+%Vivek_Kernel_TMP.vs/2376
+     1      0.275     -0.258           3.5602 
+
+%Vivek_Kernel_TMP.vs/2377
+     1      0.275     -0.258          4.17625 
+
+%Vivek_Kernel_TMP.vs/2378
+     1      0.275     -0.258          5.97147 
+
+%Vivek_Kernel_TMP.vs/2379
+     1      0.275     -0.258          3.98205 
+
+%Vivek_Kernel_TMP.vs/2380
+     1      0.275     -0.258          4.47536 
+
+%Vivek_Kernel_TMP.vs/2381
+     1      0.275     -0.258         0.100984 
+
+%Vivek_Kernel_TMP.vs/2382
+     1      0.275     -0.258          1.43028 
+
+%Vivek_Kernel_TMP.vs/2383
+     1      0.275     -0.258         -2.47177 
+
+%Vivek_Kernel_TMP.vs/2384
+     1      0.275     -0.258         -3.36087 
+
+%Vivek_Kernel_TMP.vs/2385
+     1      0.275     -0.258         -5.76495 
+
+%Vivek_Kernel_TMP.vs/2386
+     1      0.275     -0.258         -5.09263 
+
+%Vivek_Kernel_TMP.vs/2387
+     1      0.275     -0.258         -6.47618 
+
+%Vivek_Kernel_TMP.vs/2388
+     1      0.275     -0.258          4.70138 
+
+%Vivek_Kernel_TMP.vs/2389
+     1      0.275     -0.258          6.66156 
+
+%Vivek_Kernel_TMP.vs/2390
+     1      0.275     -0.258          13.1096 
+
+%Vivek_Kernel_TMP.vs/2391
+     1      0.275     -0.258          13.4938 
+
+%Vivek_Kernel_TMP.vs/2392
+     1      0.275     -0.258          15.5723 
+
+%Vivek_Kernel_TMP.vs/2393
+     1      0.275     -0.258          15.7545 
+
+%Vivek_Kernel_TMP.vs/2394
+     1      0.275     -0.258          14.6716 
+
+%Vivek_Kernel_TMP.vs/2395
+     1      0.275     -0.258          14.1318 
+
+%Vivek_Kernel_TMP.vs/2396
+     1      0.275     -0.258            11.63 
+
+%Vivek_Kernel_TMP.vs/2397
+     1      0.275     -0.258          12.1237 
+
+%Vivek_Kernel_TMP.vs/2398
+     1      0.275     -0.258          7.77334 
+
+%Vivek_Kernel_TMP.vs/2399
+     1      0.275     -0.258          4.55398 
+
+%Vivek_Kernel_TMP.vs/2400
+     1      0.275     -0.258          1.84362 
+
+%Vivek_Kernel_TMP.vs/2401
+     1      0.275     -0.258        -0.968453 
+
+%Vivek_Kernel_TMP.vs/2402
+     1      0.275     -0.258         -4.27397 
+
+%Vivek_Kernel_TMP.vs/2403
+     1      0.275     -0.258         -3.97441 
+
+%Vivek_Kernel_TMP.vs/2404
+     1      0.275     -0.258          1.70777 
+
+%Vivek_Kernel_TMP.vs/2405
+     1      0.275     -0.258          8.68371 
+
+%Vivek_Kernel_TMP.vs/2406
+     1      0.275     -0.258           8.6569 
+
+%Vivek_Kernel_TMP.vs/2407
+     1      0.275     -0.258         -5.75302 
+
+%Vivek_Kernel_TMP.vs/2408
+     1      0.275     -0.258          10.2758 
+
+%Vivek_Kernel_TMP.vs/2409
+     1      0.275     -0.258          11.0216 
+
+%Vivek_Kernel_TMP.vs/2410
+     1      0.275     -0.258          10.4351 
+
+%Vivek_Kernel_TMP.vs/2411
+     1      0.275     -0.258          9.32395 
+
+%Vivek_Kernel_TMP.vs/2412
+     1      0.275     -0.258          8.47186 
+
+%Vivek_Kernel_TMP.vs/2413
+     1      0.275     -0.258          0.25611 
+
+%Vivek_Kernel_TMP.vs/2414
+     1      0.275     -0.258          1.79602 
+
+%Vivek_Kernel_TMP.vs/2415
+     1      0.275     -0.258         -2.80847 
+
+%Vivek_Kernel_TMP.vs/2416
+     1      0.275     -0.258         -11.6329 
+
+%Vivek_Kernel_TMP.vs/2417
+     1      0.275     -0.258         -9.32766 
+
+%Vivek_Kernel_TMP.vs/2418
+     1      0.275     -0.258         -2.69589 
+
+%Vivek_Kernel_TMP.vs/2419
+     1      0.275     -0.258          4.15705 
+
+%Vivek_Kernel_TMP.vs/2420
+     1      0.275     -0.258          6.15624 
+
+%Vivek_Kernel_TMP.vs/2421
+     1      0.275     -0.258          7.33344 
+
+%Vivek_Kernel_TMP.vs/2422
+     1      0.275     -0.258          5.71432 
+
+%Vivek_Kernel_TMP.vs/2423
+     1      0.275     -0.258          6.14872 
+
+%Vivek_Kernel_TMP.vs/2424
+     1      0.275     -0.258          4.40089 
+
+%Vivek_Kernel_TMP.vs/2425
+     1      0.275     -0.258          3.83243 
+
+%Vivek_Kernel_TMP.vs/2426
+     1      0.275     -0.258          2.47277 
+
+%Vivek_Kernel_TMP.vs/2427
+     1      0.275     -0.258          3.77564 
+
+%Vivek_Kernel_TMP.vs/2428
+     1      0.275     -0.258          1.94841 
+
+%Vivek_Kernel_TMP.vs/2429
+     1      0.275     -0.258         -8.46337 
+
+%Vivek_Kernel_TMP.vs/2430
+     1      0.275     -0.258         -14.2612 
+
+%Vivek_Kernel_TMP.vs/2431
+     1      0.275     -0.258         -15.2705 
+
+%Vivek_Kernel_TMP.vs/2432
+     1      0.275     -0.258         -6.05812 
+
+%Vivek_Kernel_TMP.vs/2433
+     1      0.275     -0.258          3.68124 
+
+%Vivek_Kernel_TMP.vs/2434
+     1      0.275     -0.258          4.62412 
+
+%Vivek_Kernel_TMP.vs/2435
+     1      0.275     -0.258          4.94765 
+
+%Vivek_Kernel_TMP.vs/2436
+     1      0.275     -0.258          7.55238 
+
+%Vivek_Kernel_TMP.vs/2437
+     1      0.275     -0.258          6.41321 
+
+%Vivek_Kernel_TMP.vs/2438
+     1      0.275     -0.258          8.24719 
+
+%Vivek_Kernel_TMP.vs/2439
+     1      0.275     -0.258          1.93614 
+
+%Vivek_Kernel_TMP.vs/2440
+     1      0.275     -0.258          2.32581 
+
+%Vivek_Kernel_TMP.vs/2441
+     1      0.275     -0.258          2.17913 
+
+%Vivek_Kernel_TMP.vs/2442
+     1      0.275     -0.258          0.64178 
+
+%Vivek_Kernel_TMP.vs/2443
+     1      0.275     -0.258          -10.614 
+
+%Vivek_Kernel_TMP.vs/2444
+     1      0.275     -0.258         -24.2679 
+
+%Vivek_Kernel_TMP.vs/2445
+     1      0.275     -0.258         -22.5543 
+
+%Vivek_Kernel_TMP.vs/2446
+     1      0.275     -0.258         -5.67715 
+
+%Vivek_Kernel_TMP.vs/2447
+     1      0.275     -0.258       -0.0267133 
+
+%Vivek_Kernel_TMP.vs/2448
+     1      0.275     -0.258           2.4089 
+
+%Vivek_Kernel_TMP.vs/2449
+     1      0.275     -0.258          2.01752 
+
+%Vivek_Kernel_TMP.vs/2450
+     1      0.275     -0.258          5.41291 
+
+%Vivek_Kernel_TMP.vs/2451
+     1      0.275     -0.258          2.56798 
+
+%Vivek_Kernel_TMP.vs/2452
+     1      0.275     -0.258          4.13172 
+
+%Vivek_Kernel_TMP.vs/2453
+     1      0.275     -0.258          2.70727 
+
+%Vivek_Kernel_TMP.vs/2454
+     1      0.275     -0.258          1.42921 
+
+%Vivek_Kernel_TMP.vs/2455
+     1      0.275     -0.258           3.0451 
+
+%Vivek_Kernel_TMP.vs/2456
+     1      0.275     -0.258          1.03623 
+
+%Vivek_Kernel_TMP.vs/2457
+     1      0.275     -0.258         -15.2136 
+
+%Vivek_Kernel_TMP.vs/2458
+     1      0.275     -0.258         -26.7873 
+
+%Vivek_Kernel_TMP.vs/2459
+     1      0.275     -0.258         -25.9723 
+
+%Vivek_Kernel_TMP.vs/2460
+     1      0.275     -0.258         -12.0973 
+
+%Vivek_Kernel_TMP.vs/2461
+     1      0.275     -0.258           -2.903 
+
+%Vivek_Kernel_TMP.vs/2462
+     1      0.275     -0.258          2.13984 
+
+%Vivek_Kernel_TMP.vs/2463
+     1      0.275     -0.258          2.65119 
+
+%Vivek_Kernel_TMP.vs/2464
+     1      0.275     -0.258          3.41666 
+
+%Vivek_Kernel_TMP.vs/2465
+     1      0.275     -0.258          1.91048 
+
+%Vivek_Kernel_TMP.vs/2466
+     1      0.275     -0.258          3.32018 
+
+%Vivek_Kernel_TMP.vs/2467
+     1      0.275     -0.258          3.23831 
+
+%Vivek_Kernel_TMP.vs/2468
+     1      0.275     -0.258          1.83306 
+
+%Vivek_Kernel_TMP.vs/2469
+     1      0.275     -0.258        0.0669501 
+
+%Vivek_Kernel_TMP.vs/2470
+     1      0.275     -0.258         -5.05442 
+
+%Vivek_Kernel_TMP.vs/2471
+     1      0.275     -0.258          -12.258 
+
+%Vivek_Kernel_TMP.vs/2472
+     1      0.275     -0.258         -24.5042 
+
+%Vivek_Kernel_TMP.vs/2473
+     1      0.275     -0.258         -25.2343 
+
+%Vivek_Kernel_TMP.vs/2474
+     1      0.275     -0.258         -12.9919 
+
+%Vivek_Kernel_TMP.vs/2475
+     1      0.275     -0.258        -0.631554 
+
+%Vivek_Kernel_TMP.vs/2476
+     1      0.275     -0.258          2.77583 
+
+%Vivek_Kernel_TMP.vs/2477
+     1      0.275     -0.258          2.22542 
+
+%Vivek_Kernel_TMP.vs/2478
+     1      0.275     -0.258          3.52684 
+
+%Vivek_Kernel_TMP.vs/2479
+     1      0.275     -0.258          1.82107 
+
+%Vivek_Kernel_TMP.vs/2480
+     1      0.275     -0.258          2.20989 
+
+%Vivek_Kernel_TMP.vs/2481
+     1      0.275     -0.258          1.59355 
+
+%Vivek_Kernel_TMP.vs/2482
+     1      0.275     -0.258          1.63553 
+
+%Vivek_Kernel_TMP.vs/2483
+     1      0.275     -0.258          2.01712 
+
+%Vivek_Kernel_TMP.vs/2484
+     1      0.275     -0.258         -1.34418 
+
+%Vivek_Kernel_TMP.vs/2485
+     1      0.275     -0.258         -11.0439 
+
+%Vivek_Kernel_TMP.vs/2486
+     1      0.275     -0.258         -23.8484 
+
+%Vivek_Kernel_TMP.vs/2487
+     1      0.275     -0.258         -24.1122 
+
+%Vivek_Kernel_TMP.vs/2488
+     1      0.275     -0.258         -11.7656 
+
+%Vivek_Kernel_TMP.vs/2489
+     1      0.275     -0.258        -0.799276 
+
+%Vivek_Kernel_TMP.vs/2490
+     1      0.275     -0.258          1.65048 
+
+%Vivek_Kernel_TMP.vs/2491
+     1      0.275     -0.258         -0.58272 
+
+%Vivek_Kernel_TMP.vs/2492
+     1      0.275     -0.258        -0.929097 
+
+%Vivek_Kernel_TMP.vs/2493
+     1      0.275     -0.258         -1.97634 
+
+%Vivek_Kernel_TMP.vs/2494
+     1      0.275     -0.258         -2.30239 
+
+%Vivek_Kernel_TMP.vs/2495
+     1      0.275     -0.258         -3.52779 
+
+%Vivek_Kernel_TMP.vs/2496
+     1      0.275     -0.258         -1.20867 
+
+%Vivek_Kernel_TMP.vs/2497
+     1      0.275     -0.258         -1.54377 
+
+%Vivek_Kernel_TMP.vs/2498
+     1      0.275     -0.258         -4.24081 
+
+%Vivek_Kernel_TMP.vs/2499
+     1      0.275     -0.258         -13.9091 
+
+%Vivek_Kernel_TMP.vs/2500
+     1      0.275     -0.258         -24.0852 
+
+%Vivek_Kernel_TMP.vs/2501
+     1      0.275     -0.258          -24.689 
+
+%Vivek_Kernel_TMP.vs/2502
+     1      0.275     -0.258         -13.4721 
+
+%Vivek_Kernel_TMP.vs/2503
+     1      0.275     -0.258         -8.35641 
+
+%Vivek_Kernel_TMP.vs/2504
+     1      0.275     -0.258         -4.93531 
+
+%Vivek_Kernel_TMP.vs/2505
+     1      0.275     -0.258         -6.37646 
+
+%Vivek_Kernel_TMP.vs/2506
+     1      0.275     -0.258         -3.50501 
+
+%Vivek_Kernel_TMP.vs/2507
+     1      0.275     -0.258         -2.99733 
+
+%Vivek_Kernel_TMP.vs/2508
+     1      0.275     -0.258         -2.07722 
+
+%Vivek_Kernel_TMP.vs/2509
+     1      0.275     -0.258         -2.45801 
+
+%Vivek_Kernel_TMP.vs/2510
+     1      0.275     -0.258         -3.33128 
+
+%Vivek_Kernel_TMP.vs/2511
+     1      0.275     -0.258         -5.82858 
+
+%Vivek_Kernel_TMP.vs/2512
+     1      0.275     -0.258         -10.5528 
+
+%Vivek_Kernel_TMP.vs/2513
+     1      0.275     -0.258         -17.7895 
+
+%Vivek_Kernel_TMP.vs/2514
+     1      0.275     -0.258         -25.9641 
+
+%Vivek_Kernel_TMP.vs/2515
+     1      0.275     -0.258           -30.13 
+
+%Vivek_Kernel_TMP.vs/2516
+     1      0.275     -0.258         -23.4406 
+
+%Vivek_Kernel_TMP.vs/2517
+     1      0.275     -0.258         -15.9323 
+
+%Vivek_Kernel_TMP.vs/2518
+     1      0.275     -0.258         -2.44017 
+
+%Vivek_Kernel_TMP.vs/2519
+     1      0.275     -0.258          1.33654 
+
+%Vivek_Kernel_TMP.vs/2520
+     1      0.275     -0.258           2.5845 
+
+%Vivek_Kernel_TMP.vs/2521
+     1      0.275     -0.258          3.46093 
+
+%Vivek_Kernel_TMP.vs/2522
+     1      0.275     -0.258          1.79144 
+
+%Vivek_Kernel_TMP.vs/2523
+     1      0.275     -0.258         0.939953 
+
+%Vivek_Kernel_TMP.vs/2524
+     1      0.275     -0.258         -1.24618 
+
+%Vivek_Kernel_TMP.vs/2525
+     1      0.275     -0.258         -3.15416 
+
+%Vivek_Kernel_TMP.vs/2526
+     1      0.275     -0.258         -6.71241 
+
+%Vivek_Kernel_TMP.vs/2527
+     1      0.275     -0.258         -9.97284 
+
+%Vivek_Kernel_TMP.vs/2528
+     1      0.275     -0.258         -19.8284 
+
+%Vivek_Kernel_TMP.vs/2529
+     1      0.275     -0.258         -19.8737 
+
+%Vivek_Kernel_TMP.vs/2530
+     1      0.275     -0.258         -21.8736 
+
+%Vivek_Kernel_TMP.vs/2531
+     1      0.275     -0.258          10.9364 
+
+%Vivek_Kernel_TMP.vs/2532
+     1      0.275     -0.258          12.8927 
+
+%Vivek_Kernel_TMP.vs/2533
+     1      0.275     -0.258          14.8421 
+
+%Vivek_Kernel_TMP.vs/2534
+     1      0.275     -0.258          11.3659 
+
+%Vivek_Kernel_TMP.vs/2535
+     1      0.275     -0.258          14.6405 
+
+%Vivek_Kernel_TMP.vs/2536
+     1      0.275     -0.258          11.7449 
+
+%Vivek_Kernel_TMP.vs/2537
+     1      0.275     -0.258          8.98884 
+
+%Vivek_Kernel_TMP.vs/2538
+     1      0.275     -0.258          4.64089 
+
+%Vivek_Kernel_TMP.vs/2539
+     1      0.275     -0.258          4.76824 
+
+%Vivek_Kernel_TMP.vs/2540
+     1      0.275     -0.258          3.55422 
+
+%Vivek_Kernel_TMP.vs/2541
+     1      0.275     -0.258        -0.596246 
+
+%Vivek_Kernel_TMP.vs/2542
+     1      0.275     -0.258        -0.541192 
+
+%Vivek_Kernel_TMP.vs/2543
+     1      0.275     -0.258         -4.95629 
+
+%Vivek_Kernel_TMP.vs/2544
+     1      0.275     -0.258         -4.30706 
+
+%Vivek_Kernel_TMP.vs/2545
+     1      0.275     -0.258         -1.44139 
+
+%Vivek_Kernel_TMP.vs/2546
+     1      0.275     -0.258          -3.1262 
+
+%Vivek_Kernel_TMP.vs/2547
+     1      0.275     -0.258         -3.13533 
+
+%Vivek_Kernel_TMP.vs/2548
+     1      0.275     -0.258         -2.98685 
+
+%Vivek_Kernel_TMP.vs/2549
+     1      0.275     -0.258        0.0753218 
+
+%Vivek_Kernel_TMP.vs/2550
+     1      0.275     -0.258         -1.06569 
+
+%Vivek_Kernel_TMP.vs/2551
+     1      0.275     -0.258          2.53327 
+
+%Vivek_Kernel_TMP.vs/2552
+     1      0.275     -0.258          1.07169 
+
+%Vivek_Kernel_TMP.vs/2553
+     1      0.275     -0.258         -1.05109 
+
+%Vivek_Kernel_TMP.vs/2554
+     1      0.275     -0.258         0.112983 
+
+%Vivek_Kernel_TMP.vs/2555
+     1      0.275     -0.258         0.269356 
+
+%Vivek_Kernel_TMP.vs/2556
+     1      0.275     -0.258          1.18082 
+
+%Vivek_Kernel_TMP.vs/2557
+     1      0.275     -0.258          3.76794 
+
+%Vivek_Kernel_TMP.vs/2558
+     1      0.275     -0.258          3.77609 
+
+%Vivek_Kernel_TMP.vs/2559
+     1      0.275     -0.258          8.44109 
+
+%Vivek_Kernel_TMP.vs/2560
+     1      0.275     -0.258           13.457 
+
+%Vivek_Kernel_TMP.vs/2561
+     1      0.275     -0.258          12.0534 
+
+%Vivek_Kernel_TMP.vs/2562
+     1      0.275     -0.258           11.815 
+
+%Vivek_Kernel_TMP.vs/2563
+     1      0.275     -0.258          15.5003 
+
+%Vivek_Kernel_TMP.vs/2564
+     1      0.275     -0.258          19.5905 
+
+%Vivek_Kernel_TMP.vs/2565
+     1      0.275     -0.258          21.6113 
+
+%Vivek_Kernel_TMP.vs/2566
+     1      0.275     -0.258          22.7179 
+
+%Vivek_Kernel_TMP.vs/2567
+     1      0.275     -0.258          17.3989 
+
+%Vivek_Kernel_TMP.vs/2568
+     1      0.275     -0.258          15.5377 
+
+%Vivek_Kernel_TMP.vs/2569
+     1      0.275     -0.258          12.9273 
+
+%Vivek_Kernel_TMP.vs/2570
+     1      0.275     -0.258          5.42599 
+
+%Vivek_Kernel_TMP.vs/2571
+     1      0.275     -0.258           3.2822 
+
+%Vivek_Kernel_TMP.vs/2572
+     1      0.275     -0.258         -1.15295 
+
+%Vivek_Kernel_TMP.vs/2573
+     1      0.275     -0.258        -0.147779 
+
+%Vivek_Kernel_TMP.vs/2574
+     1      0.275     -0.258          4.42561 
+
+%Vivek_Kernel_TMP.vs/2575
+     1      0.275     -0.258           7.2692 
+
+%Vivek_Kernel_TMP.vs/2576
+     1      0.275     -0.258          7.45646 
+
+%Vivek_Kernel_TMP.vs/2577
+     1      0.275     -0.258          5.09034 
+
+%Vivek_Kernel_TMP.vs/2578
+     1      0.275     -0.258          13.9662 
+
+%Vivek_Kernel_TMP.vs/2579
+     1      0.275     -0.258           14.921 
+
+%Vivek_Kernel_TMP.vs/2580
+     1      0.275     -0.258          15.5584 
+
+%Vivek_Kernel_TMP.vs/2581
+     1      0.275     -0.258          11.7835 
+
+%Vivek_Kernel_TMP.vs/2582
+     1      0.275     -0.258          11.8759 
+
+%Vivek_Kernel_TMP.vs/2583
+     1      0.275     -0.258          9.03455 
+
+%Vivek_Kernel_TMP.vs/2584
+     1      0.275     -0.258          5.84734 
+
+%Vivek_Kernel_TMP.vs/2585
+     1      0.275     -0.258         -1.47895 
+
+%Vivek_Kernel_TMP.vs/2586
+     1      0.275     -0.258         -8.89226 
+
+%Vivek_Kernel_TMP.vs/2587
+     1      0.275     -0.258         -7.80272 
+
+%Vivek_Kernel_TMP.vs/2588
+     1      0.275     -0.258         0.176874 
+
+%Vivek_Kernel_TMP.vs/2589
+     1      0.275     -0.258          2.54365 
+
+%Vivek_Kernel_TMP.vs/2590
+     1      0.275     -0.258          4.36353 
+
+%Vivek_Kernel_TMP.vs/2591
+     1      0.275     -0.258          4.65175 
+
+%Vivek_Kernel_TMP.vs/2592
+     1      0.275     -0.258          5.14792 
+
+%Vivek_Kernel_TMP.vs/2593
+     1      0.275     -0.258          8.42082 
+
+%Vivek_Kernel_TMP.vs/2594
+     1      0.275     -0.258          6.86177 
+
+%Vivek_Kernel_TMP.vs/2595
+     1      0.275     -0.258          7.50909 
+
+%Vivek_Kernel_TMP.vs/2596
+     1      0.275     -0.258          11.8559 
+
+%Vivek_Kernel_TMP.vs/2597
+     1      0.275     -0.258          13.9948 
+
+%Vivek_Kernel_TMP.vs/2598
+     1      0.275     -0.258          7.63762 
+
+%Vivek_Kernel_TMP.vs/2599
+     1      0.275     -0.258         -1.87222 
+
+%Vivek_Kernel_TMP.vs/2600
+     1      0.275     -0.258         -13.3757 
+
+%Vivek_Kernel_TMP.vs/2601
+     1      0.275     -0.258         -11.4378 
+
+%Vivek_Kernel_TMP.vs/2602
+     1      0.275     -0.258          -3.2107 
+
+%Vivek_Kernel_TMP.vs/2603
+     1      0.275     -0.258          3.22174 
+
+%Vivek_Kernel_TMP.vs/2604
+     1      0.275     -0.258          5.20713 
+
+%Vivek_Kernel_TMP.vs/2605
+     1      0.275     -0.258          7.37387 
+
+%Vivek_Kernel_TMP.vs/2606
+     1      0.275     -0.258          7.68822 
+
+%Vivek_Kernel_TMP.vs/2607
+     1      0.275     -0.258          7.74035 
+
+%Vivek_Kernel_TMP.vs/2608
+     1      0.275     -0.258          7.28991 
+
+%Vivek_Kernel_TMP.vs/2609
+     1      0.275     -0.258           5.3373 
+
+%Vivek_Kernel_TMP.vs/2610
+     1      0.275     -0.258          6.14084 
+
+%Vivek_Kernel_TMP.vs/2611
+     1      0.275     -0.258          7.12406 
+
+%Vivek_Kernel_TMP.vs/2612
+     1      0.275     -0.258          4.88452 
+
+%Vivek_Kernel_TMP.vs/2613
+     1      0.275     -0.258         -7.13989 
+
+%Vivek_Kernel_TMP.vs/2614
+     1      0.275     -0.258         -19.4198 
+
+%Vivek_Kernel_TMP.vs/2615
+     1      0.275     -0.258         -18.5566 
+
+%Vivek_Kernel_TMP.vs/2616
+     1      0.275     -0.258         -8.78393 
+
+%Vivek_Kernel_TMP.vs/2617
+     1      0.275     -0.258          1.41836 
+
+%Vivek_Kernel_TMP.vs/2618
+     1      0.275     -0.258          3.38936 
+
+%Vivek_Kernel_TMP.vs/2619
+     1      0.275     -0.258          6.51717 
+
+%Vivek_Kernel_TMP.vs/2620
+     1      0.275     -0.258          4.08695 
+
+%Vivek_Kernel_TMP.vs/2621
+     1      0.275     -0.258          5.33127 
+
+%Vivek_Kernel_TMP.vs/2622
+     1      0.275     -0.258          1.36844 
+
+%Vivek_Kernel_TMP.vs/2623
+     1      0.275     -0.258         0.198756 
+
+%Vivek_Kernel_TMP.vs/2624
+     1      0.275     -0.258          2.19447 
+
+%Vivek_Kernel_TMP.vs/2625
+     1      0.275     -0.258          3.25896 
+
+%Vivek_Kernel_TMP.vs/2626
+     1      0.275     -0.258        -0.091546 
+
+%Vivek_Kernel_TMP.vs/2627
+     1      0.275     -0.258         -11.0487 
+
+%Vivek_Kernel_TMP.vs/2628
+     1      0.275     -0.258         -25.0824 
+
+%Vivek_Kernel_TMP.vs/2629
+     1      0.275     -0.258         -25.5054 
+
+%Vivek_Kernel_TMP.vs/2630
+     1      0.275     -0.258         -17.1497 
+
+%Vivek_Kernel_TMP.vs/2631
+     1      0.275     -0.258         -2.78808 
+
+%Vivek_Kernel_TMP.vs/2632
+     1      0.275     -0.258           1.9112 
+
+%Vivek_Kernel_TMP.vs/2633
+     1      0.275     -0.258          2.40116 
+
+%Vivek_Kernel_TMP.vs/2634
+     1      0.275     -0.258          1.96419 
+
+%Vivek_Kernel_TMP.vs/2635
+     1      0.275     -0.258          1.42124 
+
+%Vivek_Kernel_TMP.vs/2636
+     1      0.275     -0.258          3.48719 
+
+%Vivek_Kernel_TMP.vs/2637
+     1      0.275     -0.258          1.73752 
+
+%Vivek_Kernel_TMP.vs/2638
+     1      0.275     -0.258          3.13826 
+
+%Vivek_Kernel_TMP.vs/2639
+     1      0.275     -0.258          4.27552 
+
+%Vivek_Kernel_TMP.vs/2640
+     1      0.275     -0.258         -1.41685 
+
+%Vivek_Kernel_TMP.vs/2641
+     1      0.275     -0.258         -9.13851 
+
+%Vivek_Kernel_TMP.vs/2642
+     1      0.275     -0.258         -22.8191 
+
+%Vivek_Kernel_TMP.vs/2643
+     1      0.275     -0.258         -26.1214 
+
+%Vivek_Kernel_TMP.vs/2644
+     1      0.275     -0.258         -10.7605 
+
+%Vivek_Kernel_TMP.vs/2645
+     1      0.275     -0.258         -1.97105 
+
+%Vivek_Kernel_TMP.vs/2646
+     1      0.275     -0.258         0.633723 
+
+%Vivek_Kernel_TMP.vs/2647
+     1      0.275     -0.258          3.32811 
+
+%Vivek_Kernel_TMP.vs/2648
+     1      0.275     -0.258         0.413282 
+
+%Vivek_Kernel_TMP.vs/2649
+     1      0.275     -0.258        -0.094692 
+
+%Vivek_Kernel_TMP.vs/2650
+     1      0.275     -0.258          2.55371 
+
+%Vivek_Kernel_TMP.vs/2651
+     1      0.275     -0.258          1.68578 
+
+%Vivek_Kernel_TMP.vs/2652
+     1      0.275     -0.258          3.84255 
+
+%Vivek_Kernel_TMP.vs/2653
+     1      0.275     -0.258          6.29806 
+
+%Vivek_Kernel_TMP.vs/2654
+     1      0.275     -0.258         0.884461 
+
+%Vivek_Kernel_TMP.vs/2655
+     1      0.275     -0.258         -9.53289 
+
+%Vivek_Kernel_TMP.vs/2656
+     1      0.275     -0.258         -19.1248 
+
+%Vivek_Kernel_TMP.vs/2657
+     1      0.275     -0.258         -20.7217 
+
+%Vivek_Kernel_TMP.vs/2658
+     1      0.275     -0.258         -9.70948 
+
+%Vivek_Kernel_TMP.vs/2659
+     1      0.275     -0.258         -2.62774 
+
+%Vivek_Kernel_TMP.vs/2660
+     1      0.275     -0.258         -3.03217 
+
+%Vivek_Kernel_TMP.vs/2661
+     1      0.275     -0.258         -10.5416 
+
+%Vivek_Kernel_TMP.vs/2662
+     1      0.275     -0.258         -5.75627 
+
+%Vivek_Kernel_TMP.vs/2663
+     1      0.275     -0.258         -6.92858 
+
+%Vivek_Kernel_TMP.vs/2664
+     1      0.275     -0.258         -0.31964 
+
+%Vivek_Kernel_TMP.vs/2665
+     1      0.275     -0.258         0.369333 
+
+%Vivek_Kernel_TMP.vs/2666
+     1      0.275     -0.258          1.64349 
+
+%Vivek_Kernel_TMP.vs/2667
+     1      0.275     -0.258          1.77655 
+
+%Vivek_Kernel_TMP.vs/2668
+     1      0.275     -0.258         -3.59037 
+
+%Vivek_Kernel_TMP.vs/2669
+     1      0.275     -0.258         -13.2142 
+
+%Vivek_Kernel_TMP.vs/2670
+     1      0.275     -0.258         -23.2026 
+
+%Vivek_Kernel_TMP.vs/2671
+     1      0.275     -0.258         -21.7801 
+
+%Vivek_Kernel_TMP.vs/2672
+     1      0.275     -0.258         -15.3415 
+
+%Vivek_Kernel_TMP.vs/2673
+     1      0.275     -0.258         -9.26201 
+
+%Vivek_Kernel_TMP.vs/2674
+     1      0.275     -0.258         -21.4398 
+
+%Vivek_Kernel_TMP.vs/2675
+     1      0.275     -0.258         -16.1241 
+
+%Vivek_Kernel_TMP.vs/2676
+     1      0.275     -0.258         -14.1211 
+
+%Vivek_Kernel_TMP.vs/2677
+     1      0.275     -0.258         -15.6275 
+
+%Vivek_Kernel_TMP.vs/2678
+     1      0.275     -0.258         -8.55875 
+
+%Vivek_Kernel_TMP.vs/2679
+     1      0.275     -0.258         -6.80737 
+
+%Vivek_Kernel_TMP.vs/2680
+     1      0.275     -0.258         -4.13856 
+
+%Vivek_Kernel_TMP.vs/2681
+     1      0.275     -0.258          -6.6915 
+
+%Vivek_Kernel_TMP.vs/2682
+     1      0.275     -0.258         -11.6863 
+
+%Vivek_Kernel_TMP.vs/2683
+     1      0.275     -0.258         -16.1855 
+
+%Vivek_Kernel_TMP.vs/2684
+     1      0.275     -0.258         -25.8159 
+
+%Vivek_Kernel_TMP.vs/2685
+     1      0.275     -0.258         -29.7228 
+
+%Vivek_Kernel_TMP.vs/2686
+     1      0.275     -0.258         -24.8186 
+
+%Vivek_Kernel_TMP.vs/2687
+     1      0.275     -0.258         -21.0307 
+
+%Vivek_Kernel_TMP.vs/2688
+     1      0.275     -0.258          -16.174 
+
+%Vivek_Kernel_TMP.vs/2689
+     1      0.275     -0.258         -11.9923 
+
+%Vivek_Kernel_TMP.vs/2690
+     1      0.275     -0.258         -9.35972 
+
+%Vivek_Kernel_TMP.vs/2691
+     1      0.275     -0.258         -2.27161 
+
+%Vivek_Kernel_TMP.vs/2692
+     1      0.275     -0.258         -5.52572 
+
+%Vivek_Kernel_TMP.vs/2693
+     1      0.275     -0.258         -1.56558 
+
+%Vivek_Kernel_TMP.vs/2694
+     1      0.275     -0.258          2.34569 
+
+%Vivek_Kernel_TMP.vs/2695
+     1      0.275     -0.258         -1.03382 
+
+%Vivek_Kernel_TMP.vs/2696
+     1      0.275     -0.258         -5.69822 
+
+%Vivek_Kernel_TMP.vs/2697
+     1      0.275     -0.258         -12.3483 
+
+%Vivek_Kernel_TMP.vs/2698
+     1      0.275     -0.258         -16.6343 
+
+%Vivek_Kernel_TMP.vs/2699
+     1      0.275     -0.258         -19.7908 
+
+%Vivek_Kernel_TMP.vs/2700
+     1      0.275     -0.258         0.684484 
+
+%Vivek_Kernel_TMP.vs/2701
+     1      0.275     -0.258          5.00221 
+
+%Vivek_Kernel_TMP.vs/2702
+     1      0.275     -0.258          4.20169 
+
+%Vivek_Kernel_TMP.vs/2703
+     1      0.275     -0.258          5.70415 
+
+%Vivek_Kernel_TMP.vs/2704
+     1      0.275     -0.258           5.6859 
+
+%Vivek_Kernel_TMP.vs/2705
+     1      0.275     -0.258          7.30919 
+
+%Vivek_Kernel_TMP.vs/2706
+     1      0.275     -0.258          10.3714 
+
+%Vivek_Kernel_TMP.vs/2707
+     1      0.275     -0.258          9.85431 
+
+%Vivek_Kernel_TMP.vs/2708
+     1      0.275     -0.258          8.45705 
+
+%Vivek_Kernel_TMP.vs/2709
+     1      0.275     -0.258           8.0988 
+
+%Vivek_Kernel_TMP.vs/2710
+     1      0.275     -0.258          7.33786 
+
+%Vivek_Kernel_TMP.vs/2711
+     1      0.275     -0.258          5.33626 
+
+%Vivek_Kernel_TMP.vs/2712
+     1      0.275     -0.258          5.33632 

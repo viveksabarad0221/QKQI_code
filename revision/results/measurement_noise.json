@@ -1,0 +1,68 @@
+{
+ "noise_relative_to_largest_value": 0.023331270534167593,
+ "deviation_relative_to_largest_value": 0.053129574037836275,
+ "single_branch": {
+  "all": 0.82909604519774,
+  "all_CI95": [
+   0.7543051933941765,
+   0.8722729248152978
+  ],
+  "upper": 0.8413793103448275,
+  "upper_CI95": [
+   0.7262607758620689,
+   0.8952586206896551
+  ],
+  "simulation_plus_measurement_noise": {
+   "mean": 0.7949364950021729,
+   "CI95": [
+    0.7654280747501087,
+    0.8232290308561495
+   ],
+   "fraction_reaching_experiment": 0.005
+  },
+  "simulation_plus_full_deviation": {
+   "mean": 0.7907200673620166,
+   "CI95": [
+    0.7501086484137331,
+    0.8312717296827467
+   ],
+   "fraction_reaching_experiment": 0.0335
+  },
+  "simulation_plus_residuals": {
+   "mean": 0.7910838765754021,
+   "CI95": [
+    0.7544545849630595,
+    0.8317063233376792
+   ],
+   "fraction_reaching_experiment": 0.033
+  }
+ },
+ "cubed": {
+  "all": 0.950999565406345,
+  "all_CI95": [
+   0.885047262059974,
+   0.9744676227727075
+  ],
+  "upper": 0.9405172413793104,
+  "upper_CI95": [
+   0.8530172413793103,
+   0.9789762931034486
+  ],
+  "simulation_plus_measurement_noise": {
+   "mean": 0.8975577466318991,
+   "CI95": [
+    0.8653846153846154,
+    0.9358974358974359
+   ],
+   "fraction_reaching_experiment": 0.0015
+  },
+  "simulation_plus_full_deviation": {
+   "mean": 0.895030964797914,
+   "CI95": [
+    0.8419165580182529,
+    0.9402433724467623
+   ],
+   "fraction_reaching_experiment": 0.0065
+  }
+ }
+}
